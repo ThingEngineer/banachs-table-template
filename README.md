@@ -1,0 +1,29 @@
+# Research lab template
+
+Use this local Git repository to start an independent research project. It includes operating instructions, empty records, five session prompts, and the [illustrated guide](docs/research-workflow.pdf). Read or edit the [Markdown guide](docs/research-workflow.md).
+
+## Create a project
+
+Use Git and Python 3.9 or later. Configure a local Git author identity before starting. From the template root, run **one** of the commands below. Replace the example text, budget and destination. The destination must be new, under an existing directory outside any Git checkout. The command clones the committed template, removes its remote and commits your intake locally.
+
+```sh
+python3 scripts/new_project.py ../my-lab --name "My Lab" --directive "The specific question I want to pursue" --budget "Two hours for founding research, local compute only"
+```
+
+```sh
+python3 scripts/new_project.py ../my-lab --name "My Lab" --request "Survey this area and identify a worthwhile open question" --budget "Two hours for the landscape review, local compute only"
+```
+
+Open the new directory as a project. Start one session with [the launch prompt](prompts/01-launch.md). Use the intake in project.json or fill the prompt's fields directly. In request mode the owner selects the directive after seeing the research options. For a shared Git bundle, first run `git clone research-lab-template.bundle research-lab-template` and enter that folder.
+
+## Reproduce setup
+
+From the project root run `python3 scripts/check_setup.py` and `git status --short --branch`. Expected on a fresh project: the checker identifies the selected mode and Git reports a clean branch. A fresh session repeats these checks at the recorded commit and retrieves the next action and approval owner from [the handoff](HANDOFF.md). Record its actual outputs. Separately calibrate the scientific method on an approved true case and false variant.
+
+## Continue the work
+
+Read [session entry](AGENTS.md), [playbook](PLAYBOOK.md), [roadmap](research/roadmap.md), [current status](RESEARCH_STATUS.md) and [handoff](HANDOFF.md). Session prompts are ordered by use in prompts/. Shared protocols and research card templates are under protocols/ and templates/. Start the publication record as soon as a claim survives serious challenge.
+
+Run `python3 scripts/check_calibration.py` for a synthetic example of a checker catching a boundary error. Project-specific scientific calibration still requires two controls chosen for the actual research method. See [testing](protocols/testing.md), [workflow evaluation](protocols/evaluation.md), and the [trial worksheet](templates/workflow-trial.md).
+
+For editorial updates, edit the prose in docs/research-workflow.md and the individual files in prompts/. With ReportLab installed, `python3 scripts/render_guide.py` refreshes the embedded prompt copies and exports the PDF. The diagram has a Mermaid representation in the guide and a drawing in the renderer; update both when changing the architecture.
