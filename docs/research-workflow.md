@@ -1,4 +1,6 @@
-# Running a research lab with AI sessions
+# Banach’s Table
+
+A playbook for AI-assisted mathematical research
 
 1 December 2026
 
@@ -83,6 +85,10 @@ Freeze a claim, its closest known result and the decision each possible outcome 
 
 Run scripts/check_calibration.py to see a small counting oracle reject a faulty boundary case. Then calibrate the project-specific scientific checker with a known result and a plausible false variant. For experiments, compare with a tiny independent oracle, exercise boundary cases and preserve minimized counterexamples. For a constructive problem, search only when an exact evaluator can verify the witness. For a conjectured pattern, reserve cases that distinguish competing explanations. For a high-value formal lemma, check its translation back into ordinary mathematics before investing in proof search.
 
+## Working at a shared table
+
+Follow CONTRIBUTING.md for topic branches, pull requests, scientific re-review and merge conflicts. Trace each paper contribution from the person and PR to the result it supports. Confirm names, credit and responsibilities with the contributors before submission.
+
 ## Evaluate a change in methods
 
 Pilot the execution prompt on held-back true, false and previously solved questions with matched budgets and blind grading. Then measure new investigations prospectively. Count failures, time to an accepted decision, total cost, reviewer minutes and errors later reopened. Track time to an expert-readable publication packet and the expert's verdict separately. A claim of superior performance needs a defined domain, a matched expert comparison and independent judgment of mathematical interest. Use protocols/evaluation.md and templates/workflow-trial.md.
@@ -107,6 +113,8 @@ Each prompt below is also a file under prompts/. Use launch once, discovery at f
 > Save the dated brief under research/discoveries/. Fill PLAYBOOK.md with the selected directive, evidence-linked obstacles, competing approaches, choice and reversal condition, baseline, resources, stages, evidence standards and review gates. Update project.json, the roadmap, status and handoff. Commit this checkpoint. Have a fresh session follow the README from a clean checkout and identify the next action and approval owner. Fix gaps and replay. Present the playbook and baseline for approval. Before original investigation, calibrate the scientific checker on a known result and a plausible false variant with expected decisions frozen. Record both outcomes. Submit one bounded card for approval.
 >
 > Use the named roles and separate working copies in the guide as needed. Obtain acknowledgments, preserve a separate side board and budget, and use a fresh reviewer for significant claims. The orchestrator owns shared record integration.
+>
+> For a collaborative lab, name the integration owner and use CONTRIBUTING.md for branch, PR, conflict and paper-credit decisions.
 
 ### 2. Assess recent discoveries
 
@@ -127,6 +135,8 @@ Each prompt below is also a file under prompts/. Use launch once, discovery at f
 > On disagreement, preserve both outputs, isolate the smallest disputed instance or implication, and test the definitions. On success, record the exact scope and dependencies. On a stop, save the witness, prior theorem or precise gap. Charge failed attempts and review. Integrate the reviewed disposition, flag affected claims, preserve side leads with reopening conditions, and end with one justified next decision.
 >
 > Use templates/investigation.md and protocols/testing.md. Pick a search method only if its feedback can change a decision. Consult protocols/evaluation.md for a workflow pilot. Update the evidence index and review affected dependencies before promotion.
+>
+> Follow CONTRIBUTING.md for the review branch and PR. Trace contributions to individual people and the exact result.
 
 ### 4. Screen publication candidates
 
@@ -137,6 +147,8 @@ Each prompt below is also a file under prompts/. Use launch once, discovery at f
 > Keep a dated candidate list with evidence paths, fixed commits, review status, overlap with other candidates and one decisive next check. Recommend independent review, referral to the owner for manuscript consideration, parking with a reopening condition, or closure with a reason. Record the commits screened even if nothing qualifies. Send the owner a recommendation in this session; drafting, outreach and submission require a separate assignment.
 >
 > Open templates/publication.md when a candidate first survives serious challenge. Put the two theorems side by side and try the derivation. Track time to an expert-readable packet and the later expert disposition separately.
+>
+> Trace contributing PRs and offline work to named people. Invite corrections and confirm credit using CONTRIBUTING.md before manuscript submission.
 
 ### 5. Steer the next decision
 

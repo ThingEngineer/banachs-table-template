@@ -7,3 +7,5 @@ For each candidate, state the narrowest claim the evidence supports, its authors
 Keep a dated candidate list with evidence paths, fixed commits, review status, overlap with other candidates and one decisive next check. Recommend independent review, referral to the owner for manuscript consideration, parking with a reopening condition, or closure with a reason. Record the commits screened even if nothing qualifies. Send the owner a recommendation in this session; drafting, outreach and submission require a separate assignment.
 
 Open templates/publication.md when a candidate first survives serious challenge. Put the two theorems side by side and try the derivation. Track time to an expert-readable packet and the later expert disposition separately.
+
+Trace contributing PRs and offline work to named people. Invite corrections and confirm credit using CONTRIBUTING.md before manuscript submission.

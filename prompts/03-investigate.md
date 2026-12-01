@@ -7,3 +7,5 @@ Give the named specialists fixed inputs and separate working copies. Let Experim
 On disagreement, preserve both outputs, isolate the smallest disputed instance or implication, and test the definitions. On success, record the exact scope and dependencies. On a stop, save the witness, prior theorem or precise gap. Charge failed attempts and review. Integrate the reviewed disposition, flag affected claims, preserve side leads with reopening conditions, and end with one justified next decision.
 
 Use templates/investigation.md and protocols/testing.md. Pick a search method only if its feedback can change a decision. Consult protocols/evaluation.md for a workflow pilot. Update the evidence index and review affected dependencies before promotion.
+
+Follow CONTRIBUTING.md for the review branch and PR. Trace contributions to individual people and the exact result.

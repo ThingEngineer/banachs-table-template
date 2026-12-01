@@ -14,3 +14,5 @@ Name the founding specialist "[Project] — Discovery & Foundations". Give it th
 Save the dated brief under research/discoveries/. Fill PLAYBOOK.md with the selected directive, evidence-linked obstacles, competing approaches, choice and reversal condition, baseline, resources, stages, evidence standards and review gates. Update project.json, the roadmap, status and handoff. Commit this checkpoint. Have a fresh session follow the README from a clean checkout and identify the next action and approval owner. Fix gaps and replay. Present the playbook and baseline for approval. Before original investigation, calibrate the scientific checker on a known result and a plausible false variant with expected decisions frozen. Record both outcomes. Submit one bounded card for approval.
 
 Use the named roles and separate working copies in the guide as needed. Obtain acknowledgments, preserve a separate side board and budget, and use a fresh reviewer for significant claims. The orchestrator owns shared record integration.
+
+For a collaborative lab, name the integration owner and use CONTRIBUTING.md for branch, PR, conflict and paper-credit decisions.

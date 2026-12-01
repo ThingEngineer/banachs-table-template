@@ -97,8 +97,8 @@ while i < len(lines):
 def footer(canvas, doc):
     canvas.setStrokeColor(teal); canvas.line(45,37,567,37)
     canvas.setFillColor(teal); canvas.setFont("Helvetica",8)
-    canvas.drawString(45,23,"Research lab architecture")
+    canvas.drawString(45,23,"Banach’s Table   /   Research lab architecture")
     canvas.drawRightString(567,23,str(doc.page))
-doc = SimpleDocTemplate(str(source.with_suffix(".pdf")), pagesize=letter, title="Running a research lab with AI sessions",
+doc = SimpleDocTemplate(str(source.with_suffix(".pdf")), pagesize=letter, title="Banach’s Table: A playbook for AI-assisted mathematical research",
                         leftMargin=43,rightMargin=43,topMargin=38,bottomMargin=49)
 doc.build(story,onFirstPage=footer,onLaterPages=footer)

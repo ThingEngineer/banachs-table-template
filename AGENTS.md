@@ -11,3 +11,5 @@
 **Keep goals usable.** For a goal field with a 4,000-character limit, count the complete paste-ready text before handing it over. If it runs long, commit the detailed brief in the receiving session's branch. Put its path and commit in the short goal, alongside the objective, budget and finishing condition. Check that the receiving session can read it.
 
 Use RESEARCH_STATUS.md as the current index. Read the applicable files in protocols/ before starting. Reserve review time. Preserve the boundary between a proposed directive and an owner-selected directive.
+
+Read CONTRIBUTING.md before branching, reviewing a PR, resolving a conflict or integrating work. Carry contribution links into publication records.

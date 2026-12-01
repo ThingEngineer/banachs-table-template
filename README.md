@@ -1,4 +1,6 @@
-# Research lab template
+# Banach’s Table
+
+An AI-assisted research lab template for people who bring different methods to the same mathematical question. The name pairs the shared problem table associated with Stefan Banach with the engineering spirit of Tesla City. See the [community concept](docs/community-concept.md) and [contributor guide](CONTRIBUTING.md).
 
 Use this local Git repository to start an independent research project. It includes operating instructions, empty records, five session prompts, and the [illustrated guide](docs/research-workflow.pdf). Read or edit the [Markdown guide](docs/research-workflow.md).
 
