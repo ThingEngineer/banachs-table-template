@@ -29,3 +29,5 @@ Read [session entry](AGENTS.md), [playbook](PLAYBOOK.md), [roadmap](research/roa
 Run `python3 scripts/check_calibration.py` for a synthetic example of a checker catching a boundary error. Project-specific scientific calibration still requires two controls chosen for the actual research method. See [testing](protocols/testing.md), [workflow evaluation](protocols/evaluation.md), and the [trial worksheet](templates/workflow-trial.md).
 
 For editorial updates, edit the prose in docs/research-workflow.md and the individual files in prompts/. With ReportLab installed, `python3 scripts/render_guide.py` refreshes the embedded prompt copies and exports the PDF. The diagram has a Mermaid representation in the guide and a drawing in the renderer; update both when changing the architecture.
+
+For ongoing projects consult the [session operating protocol](protocols/sessions.md) and [session roster](research/session-roster.md) before monitoring, dispatch or transfer.

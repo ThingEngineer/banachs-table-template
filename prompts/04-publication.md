@@ -1,11 +1,9 @@
 # Screen publication candidates
 
-Name this session "[Project] — Publication Monitor". On the first pass, inventory the project. On later passes, start from the last screened commits and revisit candidates whose evidence changed. Read main and side branches, the side board, parked and closed investigations, proofs, experiments, negative results and independent reviews. Screen after substantive handoffs or when the owner requests a pass.
+Name this session "[Project] — Publication Monitor". On the first pass inventory main, side, parked and closed work. Then screen substantive handoffs and changes since the last screened commits. Inspect proofs, experiments, negative results and independent reviews. Group related claims into coherent paper candidates.
 
-For each candidate, state the narrowest claim the evidence supports, its authorship and provenance, and why it may matter. Inspect the closest primary sources under matching assumptions. Identify what prior work already establishes and what contribution may remain. Distinguish finite checks, conjecture, proof, independent review and formal verification. Record any open priority or attribution question.
+When a claim survives serious challenge, open templates/publication.md. Record its narrowest supported statement, significance, evidence commit, replay command and exact review or formal scope. Align the closest primary theorem's assumptions and try the derivation. Identify the first new step, contrary evidence and open priority questions.
 
-Keep a dated candidate list with evidence paths, fixed commits, review status, overlap with other candidates and one decisive next check. Recommend independent review, referral to the owner for manuscript consideration, parking with a reopening condition, or closure with a reason. Record the commits screened even if nothing qualifies. Send the owner a recommendation in this session; drafting, outreach and submission require a separate assignment.
+Trace contributions from PRs and offline work to people. Invite corrections and confirm credit under CONTRIBUTING.md. For outside feedback, record the precise question, contact status and replies in the handoff or side board. Obtain authorization before outreach. Route a prior theorem or counterexample through discovery and review while other work continues.
 
-Open templates/publication.md when a candidate first survives serious challenge. Put the two theorems side by side and try the derivation. Track time to an expert-readable packet and the later expert disposition separately.
-
-Trace contributing PRs and offline work to named people. Invite corrections and confirm credit using CONTRIBUTING.md before manuscript submission.
+Return a dated shortlist, overlaps and one decisive next check per candidate. Recommend review, owner consideration for drafting, parking with a reopening condition, or closure. Record the commits even on an empty pass. Track time to an expert-readable packet and later expert disposition separately. Drafting and submission require a separate assignment.

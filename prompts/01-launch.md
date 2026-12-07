@@ -16,3 +16,5 @@ Save the dated brief under research/discoveries/. Fill PLAYBOOK.md with the sele
 Use the named roles and separate working copies in the guide as needed. Obtain acknowledgments, preserve a separate side board and budget, and use a fresh reviewer for significant claims. The orchestrator owns shared record integration.
 
 For a collaborative lab, name the integration owner and use CONTRIBUTING.md for branch, PR, conflict and paper-credit decisions.
+
+At setup record whether the human dispatches or grants one monitor a standing mandate. Specify its limits, paired or single-lane dispatch gate, closeout evidence and renewal triggers in research/session-roster.md. Give each assignment an explicit reasoning effort and review reserve.

@@ -9,3 +9,5 @@ On disagreement, preserve both outputs, isolate the smallest disputed instance o
 Use templates/investigation.md and protocols/testing.md. Pick a search method only if its feedback can change a decision. Consult protocols/evaluation.md for a workflow pilot. Update the evidence index and review affected dependencies before promotion.
 
 Follow CONTRIBUTING.md for the review branch and PR. Trace contributions to individual people and the exact result.
+
+Before dispatch consult the roster and direction checkpoint. For a stalled lemma, translate it into another field and test a small separating example. Enforce the two-phase intake in protocols/review.md: inspect the actual context and reads, freeze the blind challenge before disclosure, then obtain the signed report and scorecard on the fixed subject. Verify signatures and replay at integration. Return the tested closeout to the monitor.

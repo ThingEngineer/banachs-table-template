@@ -37,31 +37,30 @@ def workflow():
     def node(x,y,w,title):
         d.add(Rect(x,y,w,21,rx=4,ry=4,fillColor=colors.HexColor("#e4f1ed"),strokeColor=None))
         d.add(String(x+w/2,y+7,title,fontName="Helvetica-Bold",fontSize=8.4,textAnchor="middle",fillColor=ink))
-    # Coordinates in points. Return edges run outside the two research lanes.
-    edge([(256,164),(256,158),(170,158),(170,148)])
-    edge([(256,158),(374,158),(374,148)])
-    edge([(95,174),(110,174),(110,148)])
-    edge([(45,164),(45,25),(114,25)])
-    edge([(170,127),(170,112)])
-    edge([(106,101),(84,101),(84,138),(97,138)])
-    edge([(170,91),(170,75)])
-    edge([(374,127),(374,75)])
-    for x in (170,374):
-        edge([(x,54),(x,35)])
-    edge([(190,54),(330,35)])
-    edge([(351,54),(210,35)])
-    edge([(114,24),(9,24),(9,189),(257,189),(257,185)])
-    edge([(429,24),(494,24),(494,175),(308,175)])
-    node(2,164,93,"Sources / corrections")
-    node(205,164,103,"Human owner")
-    node(97,127,146,"Orchestrator + specialists")
-    node(323,127,102,"Side research")
-    node(106,91,128,"Fresh review / fixed commit")
-    node(109,54,122,"Reviewed disposition")
-    node(312,54,124,"Side board + evidence")
-    node(114,14,109,"Progress check")
-    node(319,14,110,"Publication monitor")
-    d.add(String(59,116,"Repair",fontSize=7,fillColor=teal))
+    # The monitor controls card dispatch under the human mandate.
+    edge([(249,168),(249,151)])
+    edge([(120,140),(187,140)])
+    edge([(249,130),(249,122),(155,122),(155,114)])
+    edge([(249,122),(342,122),(342,114)])
+    edge([(155,93),(155,83),(217,83),(217,76)])
+    edge([(342,93),(342,83),(278,83),(278,76)])
+    edge([(249,55),(249,32)])
+    edge([(168,21),(60,21),(60,122),(195,122),(195,130)])
+    edge([(330,21),(352,21)])
+    edge([(462,32),(462,178),(307,178)])
+    edge([(318,69),(356,69)])
+    edge([(356,58),(318,58)])
+    node(191,168,116,"Human owner")
+    node(187,130,125,"Research Progress Check")
+    node(12,130,108,"Sources / corrections")
+    node(84,93,142,"Main owner + specialists")
+    node(293,93,100,"Side owner")
+    node(180,55,138,"Fresh two-phase review")
+    node(356,52,112,"Originating lane: repair")
+    node(168,11,162,"Signed closeouts + replay")
+    node(352,11,120,"Publication monitor")
+    d.add(String(67,52,"Dispatch gate",fontSize=8,fillColor=teal))
+    d.add(String(67,41,"and roster check",fontSize=8,fillColor=teal))
     return d
 
 story = []
@@ -87,7 +86,7 @@ while i < len(lines):
         story.append(table)
     elif line.startswith("#"):
         level = len(line)-len(line.lstrip("#")); title = line[level+1:]
-        if title in ("Start a new project","A reusable AGENTS.md","Choose the next test","Reusable prompts") or title.startswith(("2. Assess","4. Screen")):
+        if title in ("Start a new project","A reusable AGENTS.md","How sessions run","Choose the next test","Reusable prompts") or title.startswith(("2. Assess","4. Screen")):
             story.append(PageBreak())
         story.append(paragraph(title,22 if level==1 else 16 if level==2 else 13,
                                26 if level==1 else 20,"Times-Bold",space=8))

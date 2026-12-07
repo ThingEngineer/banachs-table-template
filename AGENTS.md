@@ -13,3 +13,5 @@
 Use RESEARCH_STATUS.md as the current index. Read the applicable files in protocols/ before starting. Reserve review time. Preserve the boundary between a proposed directive and an owner-selected directive.
 
 Read CONTRIBUTING.md before branching, reviewing a PR, resolving a conflict or integrating work. Carry contribution links into publication records.
+
+Read protocols/sessions.md and research/session-roster.md before dispatch, monitoring or renewal. Track exact turns. On a normal timeout continue waiting; on a wait tool error use direct reads for the rest of the turn, spaced about 30 seconds apart while active. Back off on read failure. Confirm completion or an attention request before acting.
