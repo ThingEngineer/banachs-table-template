@@ -37,7 +37,7 @@ def workflow():
     def node(x,y,w,title):
         d.add(Rect(x,y,w,21,rx=4,ry=4,fillColor=colors.HexColor("#e4f1ed"),strokeColor=None))
         d.add(String(x+w/2,y+7,title,fontName="Helvetica-Bold",fontSize=8.4,textAnchor="middle",fillColor=ink))
-    # The monitor controls card dispatch under the human mandate.
+    # The Lab Orchestrator controls card dispatch under the human mandate.
     edge([(249,168),(249,151)])
     edge([(120,140),(187,140)])
     edge([(249,130),(249,122),(155,122),(155,114)])
@@ -51,14 +51,14 @@ def workflow():
     edge([(318,69),(356,69)])
     edge([(356,58),(318,58)])
     node(191,168,116,"Human owner")
-    node(187,130,125,"Research Progress Check")
-    node(12,130,108,"Sources / corrections")
-    node(84,93,142,"Main owner + specialists")
-    node(293,93,100,"Side owner")
-    node(180,55,138,"Fresh two-phase review")
-    node(356,52,112,"Originating lane: repair")
+    node(187,130,125,"Lab Orchestrator")
+    node(12,130,108,"Literature Watch")
+    node(84,93,142,"Main Research Lead")
+    node(271,93,142,"Exploratory Research Lead")
+    node(180,55,138,"Independent Review")
+    node(356,52,112,"Originating lead repairs")
     node(168,11,162,"Signed closeouts + replay")
-    node(352,11,120,"Publication monitor")
+    node(352,11,120,"Publication Planning")
     d.add(String(67,52,"Dispatch gate",fontSize=8,fillColor=teal))
     d.add(String(67,41,"and roster check",fontSize=8,fillColor=teal))
     return d
@@ -86,7 +86,7 @@ while i < len(lines):
         story.append(table)
     elif line.startswith("#"):
         level = len(line)-len(line.lstrip("#")); title = line[level+1:]
-        if title in ("Start a new project","A reusable AGENTS.md","How sessions run","Choose the next test","Reusable prompts") or title.startswith(("2. Assess","4. Screen")):
+        if title in ("Start a new project","A reusable AGENTS.md","How sessions run","Choose the next test","Reusable prompts") or (level == 3 and title.startswith(("2. ", "4. "))):
             story.append(PageBreak())
         story.append(paragraph(title,22 if level==1 else 16 if level==2 else 13,
                                26 if level==1 else 20,"Times-Bold",space=8))

@@ -2,7 +2,7 @@
 
 **Start or resume.** Read the primary objective, roadmap, current status, latest handoff and approved goal. Check the branch, commit, local changes, relevant claims and reviews. Follow the research, discovery, verification and review protocols for the authorized stage.
 
-**Work within the assignment.** Confirm your role, fixed inputs, budget and stopping rule. Preserve local work. Specialists work in isolated copies and propose updates. The orchestrator integrates shared records. Continue through routine handoffs within the approved goal. Seek owner approval for expansion, new spending or external publication.
+**Work within the assignment.** Confirm your role, fixed inputs, budget and stopping rule. Preserve local work. Specialists work in isolated copies and propose updates. The Main Research Lead integrates shared records. Continue through routine handoffs within the approved goal. Seek owner approval for expansion, new spending or external publication.
 
 **Test what matters.** At each major cycle, refresh the dated discovery brief and coverage log. Trace corrections to dependent claims. Reproduce a baseline, then freeze the question, comparison and falsifier before testing. Distinguish finite evidence from proof. Preserve failures and unknowns. Have a fresh reviewer check significant claims at a fixed commit.
 
@@ -14,4 +14,4 @@ Use RESEARCH_STATUS.md as the current index. Read the applicable files in protoc
 
 Read CONTRIBUTING.md before branching, reviewing a PR, resolving a conflict or integrating work. Carry contribution links into publication records.
 
-Read protocols/sessions.md and research/session-roster.md before dispatch, monitoring or renewal. Track exact turns. On a normal timeout continue waiting; on a wait tool error use direct reads for the rest of the turn, spaced about 30 seconds apart while active. Back off on read failure. Confirm completion or an attention request before acting.
+Name sessions using research/session-roster.md. Read protocols/sessions.md before dispatch, monitoring or renewal. Only the human or a single authorized Lab Orchestrator may dispatch work across lanes. Track exact turns. On a normal timeout continue waiting; on a wait tool error use direct reads for the rest of the turn, spaced about 30 seconds apart while active. Back off on read failure. Confirm completion or an attention request before acting.

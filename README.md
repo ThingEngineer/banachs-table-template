@@ -16,7 +16,7 @@ python3 scripts/new_project.py ../my-lab --name "My Lab" --directive "The specif
 python3 scripts/new_project.py ../my-lab --name "My Lab" --request "Survey this area and identify a worthwhile open question" --budget "Two hours for the landscape review, local compute only"
 ```
 
-Open the new directory as a project. Start one session with [the launch prompt](prompts/01-launch.md). Use the intake in project.json or fill the prompt's fields directly. In request mode the owner selects the directive after seeing the research options. For a shared Git bundle, first run `git clone research-lab-template.bundle research-lab-template` and enter that folder.
+Open the new directory as a project. Start the Main Research Lead with [the launch prompt](prompts/01-launch.md). Use the intake in project.json or fill the prompt's fields directly. In request mode the owner selects the directive after seeing the research options. For a shared Git bundle, first run `git clone research-lab-template.bundle research-lab-template` and enter that folder.
 
 ## Reproduce setup
 
@@ -24,7 +24,17 @@ From the project root run `python3 scripts/check_setup.py` and `git status --sho
 
 ## Continue the work
 
-Read [session entry](AGENTS.md), [playbook](PLAYBOOK.md), [roadmap](research/roadmap.md), [current status](RESEARCH_STATUS.md) and [handoff](HANDOFF.md). Session prompts are ordered by use in prompts/. Shared protocols and research card templates are under protocols/ and templates/. Start the publication record as soon as a claim survives serious challenge.
+Read [session entry](AGENTS.md), [playbook](PLAYBOOK.md), [roadmap](research/roadmap.md), [current status](RESEARCH_STATUS.md) and [handoff](HANDOFF.md). Use the [session roster](research/session-roster.md) for names and responsibilities.
+
+| Prompt | Session | When to use it |
+| --- | --- | --- |
+| [1 · Launch](prompts/01-launch.md) | Main Research Lead | Set up the lab with Literature & Foundations. |
+| [2 · Survey](prompts/02-discovery.md) | Literature Watch | Check for relevant results and corrections. |
+| [3 · Investigate](prompts/03-investigate.md) | Main Research Lead or Exploratory Research Lead | Resume the assigned lead for one approved card. |
+| [4 · Assess](prompts/04-publication.md) | Publication Planning | Look for potential papers across both lanes. |
+| [5 · Steer](prompts/05-progress.md) | Lab Orchestrator | Start before delegated dispatch and reuse at closeout. The human retains dispatch in advisory mode. |
+
+Shared protocols and research card templates are under protocols/ and templates/. Start the publication record as soon as a claim survives serious challenge.
 
 Run `python3 scripts/check_calibration.py` for a synthetic example of a checker catching a boundary error. Project-specific scientific calibration still requires two controls chosen for the actual research method. See [testing](protocols/testing.md), [workflow evaluation](protocols/evaluation.md), and the [trial worksheet](templates/workflow-trial.md).
 

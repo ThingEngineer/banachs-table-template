@@ -33,4 +33,4 @@ intake = dict(name=args.name, budget=args.budget, directive=args.directive or ""
 git("add", "project.json")
 git("commit", "-m", "Record founding intake")
 print("Open this directory as a new project:", destination)
-print("Start a session with prompts/01-launch.md. Its fields can come from project.json.")
+print("Start the Main Research Lead with prompts/01-launch.md. Its fields can come from project.json.")

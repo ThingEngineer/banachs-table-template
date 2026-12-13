@@ -13,11 +13,11 @@ New projects start locally. The owner chooses whether and where to host a shared
 
 ## Review and integrate
 
-A maintainer checks scope and credits. For a scientific claim, a fresh reviewer checks the fixed subject and records the evidence and verdict. When practical, give the reviewer a statement-only assignment before exposing the author's proof in a PR. A reviewer can accept code or documentation while leaving the mathematical claim open. The orchestrator integrates shared records and links the PR, reviewed commit and resulting claim. Preserve individual contribution links and co-author credits across squash merges.
+A maintainer checks scope and credits. For a scientific claim, a fresh reviewer checks the fixed subject and records the evidence and verdict. When practical, give the reviewer a statement-only assignment before exposing the author's proof in a PR. A reviewer can accept code or documentation while leaving the mathematical claim open. The Main Research Lead integrates shared records and links the PR, reviewed commit and resulting claim. Preserve individual contribution links and co-author credits across squash merges.
 
 ## Resolve conflicts without losing research
 
-On the topic branch, start clean, fetch the shared branch and run `git merge BASE/main`. If Git stops, use `git status` and `git diff --cc` to identify the competing edits. Compare assumptions and results with both owners. Keep competing propositions under distinct IDs. Preserve immutable evidence files and give new runs their own paths. For duplicate IDs, update references alongside the records. The orchestrator reconciles the shared registry.
+On the topic branch, start clean, fetch the shared branch and run `git merge BASE/main`. If Git stops, use `git status` and `git diff --cc` to identify the competing edits. Compare assumptions and results with both owners. Keep competing propositions under distinct IDs. Preserve immutable evidence files and give new runs their own paths. For duplicate IDs, update references alongside the records. The Main Research Lead reconciles the shared registry.
 
 Edit the files, run the relevant replays and inspect `git diff --check`. Stage each resolved path with `git add <path>`, inspect `git diff --cached` and finish with `git merge --continue`. To return to the pre-merge state while the merge is pending, use `git merge --abort`. Report the new head in the PR. Obtain re-review of any changed mathematical content or evidence before merging. A clean textual merge can still change the meaning of a theorem.
 
