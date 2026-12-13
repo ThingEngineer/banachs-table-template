@@ -2,7 +2,7 @@
 
 A playbook for AI-assisted mathematical research
 
-7 December 2026
+13 December 2026
 
 The human owner sets the primary question and decides who may dispatch work. Under standing approval, Research Progress Check assigns bounded cards to the two lane owners. A main team works on one obstacle to answering it. A side session can pursue a promising lead on a separate budget. Each keeps enough evidence for someone outside the original conversation to decide what the work established and whether to continue.
 
