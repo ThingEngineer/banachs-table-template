@@ -106,13 +106,14 @@ while i < len(lines):
         story.append(table)
     elif line.startswith("#"):
         level = len(line)-len(line.lstrip("#")); title = line[level+1:]
-        if title in ("Start a new project","A reusable AGENTS.md","How sessions run","Choose the next test","Reusable prompts") or (level == 3 and title.startswith(("2. ", "4. "))):
+        if title in ("Start a new project","How to read a research update","A reusable AGENTS.md","How sessions run","Choose the next test","Reusable prompts") or (level == 3 and title.startswith(("2. ", "4. "))):
             story.append(PageBreak())
         story.append(paragraph(title,22 if level==1 else 16 if level==2 else 13,
                                26 if level==1 else 20,"Times-Bold",space=8))
     else:
         quoted = line.startswith("> ")
-        story.append(paragraph(line[2:] if quoted or line.startswith("- ") else line,inset=9 if quoted else 0))
+        story.append(paragraph(line[2:] if quoted or line.startswith("- ") else line,
+                               leading=13.5 if quoted else 14.2, inset=9 if quoted else 0))
 def footer(canvas, doc):
     canvas.setStrokeColor(teal); canvas.line(45,37,567,37)
     canvas.setFillColor(teal); canvas.setFont("Helvetica",8)

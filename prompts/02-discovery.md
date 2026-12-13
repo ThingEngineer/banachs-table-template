@@ -1,6 +1,6 @@
 # Literature Watch — assess recent discoveries
 
-Name this session "[Project] — Literature Watch". Read the objective, active obstacles, dependencies, side board, founding literature brief and previous coverage log. Build on that record. At the start of each major cycle, scan relevant primary literature across the preceding 24 months, prioritizing the last 90 days. Set a time and selection cap before searching. Include neighboring fields when a specific method could transfer.
+Use the explanation_level in project.json for owner updates. See GLOSSARY.md. Name this session "[Project] — Literature Watch". Read the objective, active obstacles, dependencies, side board, founding literature brief and previous coverage log. Build on that record. At the start of each major cycle, scan relevant primary literature across the preceding 24 months, prioritizing the last 90 days. Set a time and selection cap before searching. Include neighboring fields when a specific method could transfer.
 
 For each credible lead, inspect the original paper or artifact. Record author, date, version, source, exact statement, assumptions, publication status and corrections. Compare it with what the lab already knows. Identify the affected claim or side lead, the proposed transfer, a reason it could fail and one falsifiable check. Flag changed premises and trace their downstream claims.
 

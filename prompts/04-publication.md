@@ -1,6 +1,6 @@
 # Publication Planning — screen candidates
 
-Name this session "[Project] — Publication Planning". On the first pass inventory main, side, parked and closed work. Then screen substantive handoffs and changes since the last screened commits. Inspect proofs, experiments, negative results and independent reviews. Group related claims into coherent paper candidates.
+Use the explanation_level in project.json for owner updates. See GLOSSARY.md. Name this session "[Project] — Publication Planning". On the first pass inventory main, side, parked and closed work. Then screen substantive handoffs and changes since the last screened commits. Inspect proofs, experiments, negative results and independent reviews. Group related claims into coherent paper candidates.
 
 When a claim survives serious challenge, open templates/publication.md. Record its narrowest supported statement, significance, evidence commit, replay command and exact review or formal scope. Align the closest primary theorem's assumptions and try the derivation. Identify the first new step, contrary evidence and open priority questions.
 

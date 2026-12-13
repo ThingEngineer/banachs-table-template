@@ -70,11 +70,39 @@ From a clean template checkout, follow the README to run scripts/new_project.py 
 
 Give a second session the repository and checkpoint commit. From a clean copy, have it follow the README, run both checks and read HANDOFF.md. It should reproduce the results and identify the question or pending choice, next action and decision owner without chat history. Record the commit, commands and outcomes. Fix any gaps and repeat the check.
 
+## How to read a research update
+
+“The conjecture failed on a boundary case. We parked the approach pending a revised hypothesis.”
+
+Imagine the proposed rule was “Every prime number is odd.” A prime has exactly two positive factors. The smallest prime, 2, has just those two factors, 1 and 2. It is even. That one example settles the original claim.
+
+The team set the approach aside. A useful next question is “What if we only consider primes greater than 2?” Every even integer greater than 2 has at least three positive factors (1, 2 and itself), so the narrower rule works. Whether that helps you depends on whether your problem still needs to cover 2.
+
+### Choose an explanation level
+
+Tell the agent “Set this project's explanation level to guided.” To try a different style without saving it, say “Explain just this answer like I’m five.” These choices change the wording. The team still owes you the same checks, limits and uncertainties.
+
+| Setting | What to expect | Example |
+| --- | --- | --- |
+| eli5 | Everyday words and small steps. | Two breaks our rule. We can split two toys into two equal piles with none left over. That makes two even. |
+| plain (default) | The result first, with unfamiliar terms explained. | The rule fails because 2 is both prime and even. A single exception is enough. |
+| guided | Step-by-step reasoning with new terms introduced as needed. | A counterexample is a case that breaks a rule. The number 2 has exactly two positive factors, so it is prime. It is even, so it is a counterexample. |
+| technical | Key assumptions and standard mathematical language. | The universal claim fails at 2. Every larger even integer has a proper divisor greater than 1. |
+| expert | A compact statement and argument. | The unique even prime is 2. For k > 1 integral, 2k is composite. |
+
+### Look up a term or change the default
+
+Open GLOSSARY.md in the project folder. Use Find to look up words like “conjecture,” “bound” or “signed review.” Ask the agent to show the smallest example and explain what the answer changes for your project.
+
+The saved choice is explanation_level in project.json. From the project folder, run python3 scripts/explanation_level.py to read it. Add the desired level to change it, as in python3 scripts/explanation_level.py guided. For a new lab, scripts/new_project.py accepts --explanation-level guided.
+
 ## A reusable AGENTS.md
 
 The template includes these instructions at its root. Adapt the links as the lab evolves. Keep standing instructions here and the details of each investigation in its own brief.
 
 > **New lab setup.** When the owner asks to start a lab, follow docs/agent-setup.md and use prompts/01-launch.md in the new project. Resume existing work from the saved intake. Skip initialization during template maintenance.
+>
+> **Explain research to the reader.** Read explanation_level from project.json and use the examples in GLOSSARY.md. Default to plain. Adapt updates and decisions while preserving assumptions, uncertainty and exact evidence. Honor one-time requests without changing the saved preference.
 >
 > **Start or resume.** Read the primary objective, roadmap, current status, latest handoff and approved goal. Check the branch, commit, local changes, relevant claims and reviews. Follow the research, discovery, verification and review protocols for the authorized stage.
 >
@@ -151,6 +179,8 @@ Use 1 once, 2 at founding and major refreshes, 3 per card and 4 for publication 
 > Research request, if the directive is undecided: [text or leave blank]
 > Founding budget: [elapsed time, compute, storage, spending]
 >
+> Use the explanation_level in project.json for owner updates. See GLOSSARY.md. Default to plain. Preserve the setting when recording intake.
+>
 > Name this session "[Project] — Main Research Lead". Use the fields above or project.json. If both research fields are filled or both are blank, confirm the mode. Inspect the checkout and local changes. Read README.md, LICENSE and AGENTS.md. Propose a bounded founding search and setup plan. After approval, record intake, run setup checks and commit before assigning worktrees.
 >
 > Ask who owns each output, what may be shared, which licenses or restrictions apply, how to credit contributors and who approves publication. Record decisions in PLAYBOOK.md. Keep unresolved work private. Preserve the template’s MIT notice and document research terms separately in README.md. Never assume MIT applies to new research.
@@ -167,7 +197,7 @@ Use 1 once, 2 at founding and major refreshes, 3 per card and 4 for publication 
 
 ### 2. Literature Watch — assess recent discoveries
 
-> Name this session "[Project] — Literature Watch". Read the objective, active obstacles, dependencies, side board, founding literature brief and previous coverage log. Build on that record. At the start of each major cycle, scan relevant primary literature across the preceding 24 months, prioritizing the last 90 days. Set a time and selection cap before searching. Include neighboring fields when a specific method could transfer.
+> Use the explanation_level in project.json for owner updates. See GLOSSARY.md. Name this session "[Project] — Literature Watch". Read the objective, active obstacles, dependencies, side board, founding literature brief and previous coverage log. Build on that record. At the start of each major cycle, scan relevant primary literature across the preceding 24 months, prioritizing the last 90 days. Set a time and selection cap before searching. Include neighboring fields when a specific method could transfer.
 >
 > For each credible lead, inspect the original paper or artifact. Record author, date, version, source, exact statement, assumptions, publication status and corrections. Compare it with what the lab already knows. Identify the affected claim or side lead, the proposed transfer, a reason it could fail and one falsifiable check. Flag changed premises and trace their downstream claims.
 >
@@ -177,7 +207,7 @@ Use 1 once, 2 at founding and major refreshes, 3 per card and 4 for publication 
 
 ### 3. Research leads — investigate one approved question
 
-> Resume “[Project] — Main Research Lead” or “[Project] — Exploratory Research Lead” for the assigned lane. Check the roster and direction checkpoint before dispatch. Use [base commit] and [approved question and budget]. Read the playbook, dependencies, previous attempts and handoff. State the exact claim, closest result and decision changed by a proof, counterexample or prior derivation. Reserve review time.
+> Use the explanation_level in project.json for owner updates. See GLOSSARY.md. Resume “[Project] — Main Research Lead” or “[Project] — Exploratory Research Lead” for the assigned lane. Check the roster and direction checkpoint before dispatch. Use [base commit] and [approved question and budget]. Read the playbook, dependencies, previous attempts and handoff. State the exact claim, closest result and decision changed by a proof, counterexample or prior derivation. Reserve review time.
 >
 > Choose a relevant technique from protocols/mathematical-techniques.md. Freeze the cheapest decisive test in templates/investigation.md using protocols/testing.md. Try free help before optimizing or change one quantifier to expose a hidden assumption. For a stalled lemma, try bypassing the premise, using the obstruction or translating it into another field. Test a small separating case.
 >
@@ -191,7 +221,7 @@ Use 1 once, 2 at founding and major refreshes, 3 per card and 4 for publication 
 
 ### 4. Publication Planning — screen candidates
 
-> Name this session "[Project] — Publication Planning". On the first pass inventory main, side, parked and closed work. Then screen substantive handoffs and changes since the last screened commits. Inspect proofs, experiments, negative results and independent reviews. Group related claims into coherent paper candidates.
+> Use the explanation_level in project.json for owner updates. See GLOSSARY.md. Name this session "[Project] — Publication Planning". On the first pass inventory main, side, parked and closed work. Then screen substantive handoffs and changes since the last screened commits. Inspect proofs, experiments, negative results and independent reviews. Group related claims into coherent paper candidates.
 >
 > When a claim survives serious challenge, open templates/publication.md. Record its narrowest supported statement, significance, evidence commit, replay command and exact review or formal scope. Align the closest primary theorem's assumptions and try the derivation. Identify the first new step, contrary evidence and open priority questions.
 >
@@ -201,7 +231,7 @@ Use 1 once, 2 at founding and major refreshes, 3 per card and 4 for publication 
 
 ### 5. Lab Orchestrator — steer the research lanes
 
-> Start or resume "[Project] — Lab Orchestrator". Before succession check research/session-roster.md. Read protocols/sessions.md and the owner's mandate. Confirm the sole dispatcher, goal, limits and dispatch gate. In advisory mode recommend goals to the human. With standing approval dispatch through the two leads within its terms. Expansion needs human approval.
+> Use the explanation_level in project.json for owner updates. See GLOSSARY.md. Start or resume "[Project] — Lab Orchestrator". Before succession check research/session-roster.md. Read protocols/sessions.md and the owner's mandate. Confirm the sole dispatcher, goal, limits and dispatch gate. In advisory mode recommend goals to the human. With standing approval dispatch through the two leads within its terms. Expansion needs human approval.
 >
 > Track exact threads and turns. Keep monitoring on timeout. After a wait_threads error use read_thread for each affected thread for the rest of the turn. Check the assigned turn about every 30 seconds. Back off on read failure and retain the last confirmed state. Confirm completion or an attention request before acting. Never redispatch on monitoring error.
 >

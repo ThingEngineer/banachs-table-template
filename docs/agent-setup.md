@@ -10,6 +10,8 @@ Read the request and any existing project intake first. Ask one short round of q
 - Is there an exact primary directive, or should a literature survey help choose one? Preserve the owner’s wording in exactly one field. A broad topic goes in the research request. Leave the final selection open.
 - What limits apply to the founding search? Offer a concrete starting budget, such as one hour, local computation and no paid services. Confirm the limits before using them.
 
+Honor any requested [explanation level](../GLOSSARY.md#explanation-levels) immediately. The choices are `eli5`, `plain`, `guided`, `technical` and `expert`. Mention that the owner can change it later. If unspecified, keep the saved setting or use `plain` when absent. This optional preference never delays setup and does not count as research intake.
+
 Keep the project local and private by default. Get explicit permission before hosting, pushing, sharing unpublished details, spending money or changing visibility. Never include private research in external searches without approval.
 
 ## 2. Choose the correct working copy
@@ -35,14 +37,14 @@ Record the source revision. Proceed only if the checker reports `blank template`
 python3 scripts/new_project.py "/path/to/my-lab" --name "My Lab" --request "Survey graph coloring and propose questions" --budget "One hour, local compute, no paid services"
 ```
 
-Use the owner’s absolute destination path so the lab lives outside the temporary folder. The script removes the remote and commits the intake. Switch to the new project.
+Append `--explanation-level guided` with the requested level in place of `guided` if provided. Otherwise the script inherits the template preference. Use the owner’s absolute destination path so the lab lives outside the temporary folder. The script removes the remote and commits the intake. Switch to the new project.
 
 ### Empty folder or owner-created GitHub copy
 
 - **Empty folder outside Git.** Clone the template into it. Verify the remote points to the template, then run `git remote remove origin` before recording research details.
 - **GitHub’s Use this template.** Open or clone the owner’s generated repository. Confirm it belongs to them and is distinct from the upstream template. Keep their remote. Do not push.
 
-Record the starting commit. Require a clean checkout, a blank result from `python3 scripts/check_setup.py` and no prior research. Use a JSON writer to fill `name`, `budget` and exactly one of `directive` or `research_request` in `project.json`. Leave the unused field and `selected_directive` empty. Check the intake, stage only `project.json` and commit locally.
+Record the starting commit. Require a clean checkout, a blank result from `python3 scripts/check_setup.py` and no prior research. Use a JSON writer to fill `name`, `budget` and exactly one of `directive` or `research_request` in `project.json`. Leave the unused field and `selected_directive` empty. Preserve `explanation_level` or set the owner's choice using `python3 scripts/explanation_level.py LEVEL`. Check the intake, stage only `project.json` and commit locally.
 
 ### Existing or interrupted setup
 
@@ -60,7 +62,7 @@ git remote
 git rev-parse HEAD
 ```
 
-Confirm the chosen mode, the exact intake, a clean new checkout and only the expected remotes. The synthetic check should accept 28 known cases and catch the false variant at zero. This tests the example checker only. If a check fails, preserve the evidence, resolve the cause within scope and rerun it.
+Confirm the chosen mode, explanation level, exact intake, a clean new checkout and only the expected remotes. The synthetic check should accept 28 known cases and catch the false variant at zero. This tests the example checker only. If a check fails, preserve the evidence, resolve the cause within scope and rerun it.
 
 Continue in the new project with [the launch prompt](../prompts/01-launch.md), using the saved intake. Name or resume “[Project] — Main Research Lead” where supported. If a fresh session is required, provide the folder and a ready-to-paste instruction to resume prompt 1 using `project.json`. Keep the human in charge of dispatch unless they delegate it.
 

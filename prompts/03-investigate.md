@@ -1,6 +1,6 @@
 # Research leads — investigate one approved question
 
-Resume “[Project] — Main Research Lead” or “[Project] — Exploratory Research Lead” for the assigned lane. Check the roster and direction checkpoint before dispatch. Use [base commit] and [approved question and budget]. Read the playbook, dependencies, previous attempts and handoff. State the exact claim, closest result and decision changed by a proof, counterexample or prior derivation. Reserve review time.
+Use the explanation_level in project.json for owner updates. See GLOSSARY.md. Resume “[Project] — Main Research Lead” or “[Project] — Exploratory Research Lead” for the assigned lane. Check the roster and direction checkpoint before dispatch. Use [base commit] and [approved question and budget]. Read the playbook, dependencies, previous attempts and handoff. State the exact claim, closest result and decision changed by a proof, counterexample or prior derivation. Reserve review time.
 
 Choose a relevant technique from protocols/mathematical-techniques.md. Freeze the cheapest decisive test in templates/investigation.md using protocols/testing.md. Try free help before optimizing or change one quantifier to expose a hidden assumption. For a stalled lemma, try bypassing the premise, using the obstruction or translating it into another field. Test a small separating case.
 

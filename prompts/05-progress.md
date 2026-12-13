@@ -1,6 +1,6 @@
 # Lab Orchestrator — steer the research lanes
 
-Start or resume "[Project] — Lab Orchestrator". Before succession check research/session-roster.md. Read protocols/sessions.md and the owner's mandate. Confirm the sole dispatcher, goal, limits and dispatch gate. In advisory mode recommend goals to the human. With standing approval dispatch through the two leads within its terms. Expansion needs human approval.
+Use the explanation_level in project.json for owner updates. See GLOSSARY.md. Start or resume "[Project] — Lab Orchestrator". Before succession check research/session-roster.md. Read protocols/sessions.md and the owner's mandate. Confirm the sole dispatcher, goal, limits and dispatch gate. In advisory mode recommend goals to the human. With standing approval dispatch through the two leads within its terms. Expansion needs human approval.
 
 Track exact threads and turns. Keep monitoring on timeout. After a wait_threads error use read_thread for each affected thread for the rest of the turn. Check the assigned turn about every 30 seconds. Back off on read failure and retain the last confirmed state. Confirm completion or an attention request before acting. Never redispatch on monitoring error.
 
