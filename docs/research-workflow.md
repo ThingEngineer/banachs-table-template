@@ -36,31 +36,46 @@ The Main Research Lead integrates shared records. For each assignment, specify t
 
 ## Start a new project
 
-1. Choose a project name and founding budget. Supply a primary directive if decided, or describe the area and what you want the lab to learn before choosing one.
-2. From the template checkout run scripts/new_project.py with a new destination, --name, --budget and either --directive or --request. The README has both commands. Open that new directory in your session manager.
-3. Use prompt 1 to start the Main Research Lead. The intake in project.json supplies its fields. In research-request mode the owner selects the directive after the landscape review. Record that selection before drafting the project playbook.
+Choose a lab name, a local folder and a budget for the first search. Give an exact question as your **primary directive** or describe a topic as a **research request**. With a request, you choose the directive after the literature survey.
+
+### Set up with an AI agent
+
+Paste this into an agent that can run Git and Python on your computer. Add any details you already know. If you used GitHub’s **Use this template**, include your new repository or folder.
+
+```text
+Set up a new research lab for me using https://github.com/ThingEngineer/banachs-table-template
+Read AGENTS.md and follow docs/agent-setup.md. Ask for missing details, create the
+project, run the checks and start the Main Research Lead. Keep my work local and
+private. Show me the founding research plan for approval before starting the search.
+```
+
+The agent asks for missing details, sets up your project and reports the folder, commit and check results. It waits for your approval before searching and keeps your work local. If setup stops, point the agent at the same folder to resume.
+
+### Set up manually
+
+From a clean template checkout, follow the README to run scripts/new_project.py with a new folder outside Git, --name, --budget and either --directive or --request. Open the new folder and give prompt 1 to the Main Research Lead. If the agent already started this session, continue there.
 
 ## Starter repository map
 
-Create folders as their first records are written. The README should link to the playbook, current status, handoff and setup checks so a new session has one place to start.
-
-- **README.md and AGENTS.md** give people the setup and replay commands, and agents their standing instructions.
-- **PLAYBOOK.md and research/roadmap.md** explain why the lab chose its methods and which stages, owners and decisions come next.
-- **RESEARCH_STATUS.md and HANDOFF.md** record accepted findings and open questions, then the checkpoint, evidence and next action for whoever resumes.
-- **protocols/ and prompts/** hold the shared research, discovery, verification and review rules, and the reusable session prompts.
-- **research/** holds the founding literature brief, dated discovery logs and a folder per investigation for its question, plan and result. The Exploratory Research Lead keeps a separate board and branch.
-- **registry/** indexes claims, dependencies, investigations and discoveries by stable ID. Each entry points to its evidence.
-- **experiments/, verification/ and reviews/** hold raw runs and inputs, records of checks performed, and independent assessments of specific commits.
-- **scripts/ and tests/** hold the commands that validate records and reproduce a small baseline.
+- **README.md and AGENTS.md** cover setup and session rules. **docs/agent-setup.md** guides the agent through setup and recovery. **project.json** stores the intake.
+- **PLAYBOOK.md and research/roadmap.md** explain the methods, stages and decision points.
+- **RESEARCH_STATUS.md and HANDOFF.md** record findings, open questions, evidence and the next action.
+- **protocols/ and prompts/** contain the operating rules and five research session prompts.
+- **research/** holds literature briefs, investigations and the roster. The Exploratory Research Lead maintains a separate board and branch.
+- **registry/** links claims, dependencies, investigations and discoveries to evidence by stable ID.
+- **experiments/, verification/ and reviews/** preserve raw runs, checks and independent assessments.
+- **scripts/check_setup.py** checks the project records. **scripts/check_calibration.py** tests the example checker against known cases and a deliberate error.
 
 ## Check setup from a fresh session
 
-Give a second session the repository and checkpoint commit. Have it open a clean working copy, follow the README, run the documented setup checks, and read the handoff. Ask it to report the directive, the next action and who can authorize it. Setup passes when it reproduces the expected outputs and finds those answers using the repository alone. If it needs a hint from the founding chat, add the missing instruction or evidence and repeat the check. Record the tested commit, commands and outcome.
+Give a second session the repository and checkpoint commit. From a clean copy, have it follow the README, run both checks and read HANDOFF.md. It should reproduce the results and identify the question or pending choice, next action and decision owner without chat history. Record the commit, commands and outcomes. Fix any gaps and repeat the check.
 
 ## A reusable AGENTS.md
 
 The template includes these instructions at its root. Adapt the links as the lab evolves. Keep standing instructions here and the details of each investigation in its own brief.
 
+> **New lab setup.** When the owner asks to start a lab, follow docs/agent-setup.md and use prompts/01-launch.md in the new project. Resume existing work from the saved intake. Skip initialization during template maintenance.
+>
 > **Start or resume.** Read the primary objective, roadmap, current status, latest handoff and approved goal. Check the branch, commit, local changes, relevant claims and reviews. Follow the research, discovery, verification and review protocols for the authorized stage.
 >
 > **Work within the assignment.** Confirm your role, fixed inputs, budget and stopping rule. Preserve local work. Specialists work in isolated copies and propose updates. The Main Research Lead integrates shared records. Continue through routine handoffs within the approved goal. Seek owner approval for expansion, new spending or external publication.

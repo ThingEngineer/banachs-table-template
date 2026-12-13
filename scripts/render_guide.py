@@ -12,6 +12,16 @@ from reportlab.platypus import SimpleDocTemplate, Paragraph, Table, TableStyle, 
 root = Path(__file__).resolve().parents[1]
 source = root / "docs/research-workflow.md"
 prefix = source.read_text().split("### 1. ", 1)[0].rstrip()
+# Keep the copyable setup request identical to the one in the README.
+readme = (root / "README.md").read_text()
+# A lab may have replaced its README. In that case retain the guide's copy.
+section = readme.partition("## Set up with an AI agent")[2].partition("\n## ")[0]
+setup = re.search(r"^```text\n.+?^```$", section, re.MULTILINE | re.DOTALL)
+if setup:
+    prefix, count = re.subn(r"^```text\n.*?^```$", lambda _: setup.group(), prefix,
+                            flags=re.MULTILINE | re.DOTALL)
+    if count != 1:
+        raise ValueError("Expected one setup request in the illustrated guide.")
 parts = [prefix]
 for i, path in enumerate(sorted((root / "prompts").glob("*.md")), 1):
     title, body = path.read_text().strip().split("\n", 1)
@@ -70,9 +80,19 @@ while i < len(lines):
     line = lines[i]; i += 1
     if not line or line == ">": continue
     if line.startswith("```"):
+        start = i
         while lines[i] != "```": i += 1
+        if line == "```mermaid":
+            story.append(workflow())
+        elif line == "```text":
+            request = "<br/>".join(escape(row) for row in lines[start:i])
+            story.append(Paragraph(request, ParagraphStyle(
+                "setup", fontName="Helvetica", fontSize=10, leading=14, textColor=ink,
+                backColor=colors.HexColor("#e4f1ed"), borderPadding=9,
+                leftIndent=9, rightIndent=9, spaceBefore=11, spaceAfter=16)))
+        else:
+            raise ValueError(f"Unsupported guide block: {line}")
         i += 1
-        story.append(workflow())
     elif line.startswith("|"):
         rows = [line]
         while i < len(lines) and lines[i].startswith("|"):
