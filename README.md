@@ -4,6 +4,14 @@ An AI-assisted research lab template for people who bring different methods to t
 
 Use this local Git repository to start an independent research project. It includes operating instructions, empty records, five session prompts, and the [illustrated guide](docs/research-workflow.pdf). Read or edit the [Markdown guide](docs/research-workflow.md).
 
+## License and research ownership
+
+The [MIT License](LICENSE) covers the Banach’s Table template, including its code, prompts, documentation and forms. Keep the copyright and permission notices in copies or substantial portions of the template. Citing Banach’s Table in a paper is welcome and optional.
+
+Using the template does not automatically license independently created proofs, manuscripts, datasets or code under MIT. You can keep research private. Before sharing, confirm who holds the rights, check contributor agreements and third-party restrictions, and state which terms apply to each output.
+
+Record ownership, credit and release decisions in the [playbook](PLAYBOOK.md). When adapting this README, retain the template notice and describe the terms for your own materials separately.
+
 ## Create a project
 
 Use Git and Python 3.9 or later. Configure a local Git author identity before starting. From the template root, run **one** of the commands below. Replace the example text, budget and destination. The destination must be new, under an existing directory outside any Git checkout. The command clones the committed template, removes its remote and commits your intake locally.

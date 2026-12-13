@@ -103,6 +103,12 @@ Freeze a claim, its closest known result and the decision each possible outcome 
 
 Run scripts/check_calibration.py to see a small counting oracle reject a faulty boundary case. Then calibrate the project-specific scientific checker with a known result and a plausible false variant. For experiments, compare with a tiny independent oracle, exercise boundary cases and preserve minimized counterexamples. For a constructive problem, search only when an exact evaluator can verify the witness. For a conjectured pattern, reserve cases that distinguish competing explanations. For a high-value formal lemma, check its translation back into ordinary mathematics before investing in proof search.
 
+## Research rights and publication
+
+The MIT License covers the template, including its scripts, prompts and guide. Keep the copyright and permission notices with copies or substantial portions. Citing Banach’s Table in a paper is optional.
+
+Independently created research can have separate terms. For example, a lab can release its checking code under MIT while keeping its manuscript private. At setup, confirm rights and restrictions with contributors. Record credit, visibility, licensing and release authority in PLAYBOOK.md. Keep unresolved work private and describe approved terms in the project README.
+
 ## Working at a shared table
 
 Follow CONTRIBUTING.md for topic branches, pull requests, scientific re-review and merge conflicts. Trace each paper contribution from the person and PR to the result it supports. Confirm names, credit and responsibilities with the contributors before submission.
@@ -113,7 +119,7 @@ Pilot the execution prompt on held-back true, false and previously solved questi
 
 ## Reusable prompts
 
-Use prompt 1 once. Run Literature Watch at founding and major refreshes. Use prompt 3 for each approved card and prompt 4 to assess publication candidates. Use prompt 5 before delegating dispatch and resume that session at closeout. All five prompts are in prompts/.
+Use 1 once, 2 at founding and major refreshes, 3 per card and 4 for publication candidates. Start 5 before delegating dispatch and resume it at closeout. Find all five in prompts/.
 
 ### 1. Main Research Lead — launch a lab
 
@@ -122,19 +128,19 @@ Use prompt 1 once. Run Literature Watch at founding and major refreshes. Use pro
 > Research request, if the directive is undecided: [text or leave blank]
 > Founding budget: [elapsed time, compute, storage, spending]
 >
-> Name this session "[Project] — Main Research Lead". Use the completed fields above or the intake saved in project.json. Confirm which mode the owner intends if both fields are filled or both are empty. Inspect the local checkout and existing work. Read README.md and AGENTS.md. Propose a bounded founding search and setup plan. After owner approval, record the intake, run the setup checks and commit the starting state before dispatching any child to a worktree.
+> Name this session "[Project] — Main Research Lead". Use the fields above or project.json. If both research fields are filled or both are blank, confirm the mode. Inspect the checkout and local changes. Read README.md, LICENSE and AGENTS.md. Propose a bounded founding search and setup plan. After approval, record intake, run setup checks and commit before assigning worktrees.
 >
-> For a declared directive, preserve the owner's wording. For an open request, commission a landscape review first. Return two or three distinct feasible directives, or explain why fewer are supported. For each give the closest prior result, open obstacle, tractable baseline, likely value, limitation and cost. Recommend one with reasons. Record the options and wait for the owner's selection or revision before adopting a directive or authorizing an investigation.
+> Ask who owns each output, what may be shared, which licenses or restrictions apply, how to credit contributors and who approves publication. Record decisions in PLAYBOOK.md. Keep unresolved work private. Preserve the template’s MIT notice and document research terms separately in README.md. Never assume MIT applies to new research.
+>
+> Preserve a declared directive verbatim. For an open request, survey the field first. Offer two or three feasible directives or explain why fewer qualify. Compare prior results, obstacles, baselines, value, limits and costs. Recommend one and record the options. Wait for the owner’s choice before adopting a directive or starting an investigation.
 >
 > Name the founding specialist "[Project] — Literature & Foundations". Give it the committed base, budget and stopping rule. Inspect original papers, recent discoveries, corrections, neighboring methods, proofs, datasets, code and benchmarks as relevant. Follow citations back to foundations and forward to contrary results. Log dates, queries, gaps, versions and exact assumptions. Once the directive is settled, focus the review on it and reuse the landscape evidence. Return the closest theorem, a case it settles, the smallest meaningful case left open, and a plausible failure when an assumption is removed.
 >
 > Save the dated brief under research/discoveries/. Fill PLAYBOOK.md with the selected directive, evidence-linked obstacles, competing approaches, choice and reversal condition, baseline, resources, stages, evidence standards and review gates. Update project.json, the roadmap, status and handoff. Commit this checkpoint. Have a fresh session follow the README from a clean checkout and identify the next action and approval owner. Fix gaps and replay. Present the playbook and baseline for approval. Before original investigation, calibrate the scientific checker on a known result and a plausible false variant with expected decisions frozen. Record both outcomes. Submit one bounded card for approval.
 >
-> Use the names in research/session-roster.md. Assign separate working copies and obtain acknowledgments. As Main Research Lead, integrate shared records. For approved side work, use "[Project] — Exploratory Research Lead" with its own board and budget. Open a fresh "[Project] — Independent Review · [card ID]" for each significant claim.
+> Follow research/session-roster.md. Use isolated worktrees and confirm assignments. Integrate shared records. Give "[Project] — Exploratory Research Lead" its own board and budget for approved side work. Open a fresh "[Project] — Independent Review · [card ID]" for each significant claim. Identify the integration owner. Follow CONTRIBUTING.md for branches, PRs, conflicts and paper credit.
 >
-> For a collaborative lab, identify the person responsible for integration and use CONTRIBUTING.md for branch, PR, conflict and paper-credit decisions.
->
-> Record whether the human dispatches or delegates to one "[Project] — Lab Orchestrator". Use prompt 5 in that session before delegated dispatch. Specify its limits, paired or single-lane dispatch gate, closeout evidence and renewal triggers in research/session-roster.md. Give each assignment an explicit reasoning effort and review reserve.
+> In research/session-roster.md record who dispatches, limits, lane gates, closeout evidence and renewal triggers. The human may delegate to one "[Project] — Lab Orchestrator" using prompt 5. Specify reasoning effort and review time per assignment.
 
 ### 2. Literature Watch — assess recent discoveries
 
