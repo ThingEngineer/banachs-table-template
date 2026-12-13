@@ -51,6 +51,10 @@ Read [session entry](AGENTS.md), [playbook](PLAYBOOK.md), [roadmap](research/roa
 
 Shared protocols and research card templates are under protocols/ and templates/. Start the publication record as soon as a claim survives serious challenge.
 
+When a proof stalls, use [Choosing a mathematical technique](protocols/mathematical-techniques.md) to find a test that could change the next decision. Try giving a method free help, changing one assumption or turning a counterexample into a new construction. Record the prediction on the [investigation card](templates/investigation.md). At the five-card checkpoint, distinguish what the lab established, which choice changed and what it can now do toward the original goal.
+
+For a workflow comparison, use the [practice questions](docs/trial-questions.md) and keep the [grader's key](docs/trial-key.md) separate. Run `python3 scripts/check_techniques.py` to replay finite examples. Use unseen tasks for an actual comparison.
+
 Run `python3 scripts/check_calibration.py` for a synthetic example of a checker catching a boundary error. Project-specific scientific calibration still requires two controls chosen for the actual research method. See [testing](protocols/testing.md), [workflow evaluation](protocols/evaluation.md), and the [trial worksheet](templates/workflow-trial.md).
 
 For editorial updates, edit the prose in docs/research-workflow.md and the individual files in prompts/. With ReportLab installed, `python3 scripts/render_guide.py` refreshes the embedded prompt copies and exports the PDF. The diagram has a Mermaid representation in the guide and a drawing in the renderer; update both when changing the architecture.

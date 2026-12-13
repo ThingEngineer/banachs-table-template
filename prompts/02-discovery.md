@@ -6,4 +6,4 @@ For each credible lead, inspect the original paper or artifact. Record author, d
 
 Return a short ranked brief and dated coverage log, including gaps, inaccessible sources and negative searches. Send proposed updates to the Main Research Lead and flag changed assumptions for the Lab Orchestrator or human dispatcher. Leave application to the assigned specialist. An empty shortlist is a valid outcome.
 
-Between major scans, refresh changed sources, terms and dependencies. Match definitions with the closest prior result and attempt to derive the proposed claim. Record the derivation or its first missing implication.
+Refresh changed sources and dependencies. Once the proof method emerges, search again within budget by mechanism, equivalent formulations and intermediate lemmas. Use permitted public terms only. Follow protocols/discovery.md. Match definitions, attempt the derivation and record existing steps, the first gap and any change in credit.
