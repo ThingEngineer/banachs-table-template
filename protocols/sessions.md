@@ -14,6 +14,8 @@ Once in each five-card block per lane, before selecting a card, have the lane le
 
 At the checkpoint cite all five decisions in the lane handoff. Compare continuing, a technically different attack and parking. For each live route give the weakest missing implication, its relevance to the objective, and a bounded test that would change the choice. For parking give a reopening condition. Record the reason for choosing and what would reverse it. When a key lemma stalls, translate it into another field's terms and try the cheapest separating example.
 
+Grant the five reviewed outcomes together, retaining their assumptions and costs. What can we now do toward the primary objective that we could not do before? Separate [mathematical, strategic and objective progress](mathematical-techniques.md#6-what-can-we-now-do-for-the-primary-objective). Cite evidence for each or say none is demonstrated. Identify the first remaining obstacle. An equivalence still needs a way to decide one side. Use this assessment to choose the next test.
+
 ## Safe renewal
 
 Check each lane's roster at signed closeout. Renew its continuing roles at a series change, after five signed cards on the same roster, or earlier at closeout when repeated context loss drops a constraint or repeats work. Preserve the worktrees. Hold dispatch in that lane, finish tracked turns, and write evidence, failures, tested commits, limits and next action. Start successors from written handoffs. Log old and new IDs and read each successor's acknowledgment. On retries reuse the recorded successor. Check the outgoing final turn, empty queue, goal and schedule obligations before archiving. If a check fails, keep the predecessor available. Reset only the renewed lane's roster count.

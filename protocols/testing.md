@@ -2,6 +2,10 @@
 
 Freeze the model, inputs, baseline and expected decisions. Check a true case and a plausible false variant. Use a tiny independent exhaustive oracle where feasible. Generate boundary cases and test a justified invariant such as relabeling. Seed a known fault and require detection. Minimize discrepancies, retain regressions and distinguish timeout, missing evidence and counterexample.
 
+Before optimizing, consider [free help](mathematical-techniques.md#2-could-the-method-succeed-even-with-free-help). Freeze the target resource and show the idealized model covers the proposed methods at no greater cost. Limit a negative result to that family. Restore every omitted cost before claiming a gain.
+
+For a sensitive premise, change one quantifier, boundary or choice of adversary. Seek a [separating example](mathematical-techniques.md#3-what-is-allowed-to-change-between-calls) and evaluate both statements on it. For repeated transformations check the invariant on reachable intermediate states, including the final step. A finite pass still needs a preservation argument.
+
 For constructive search, freeze an exact evaluator, total cost and baseline. Compare structurally distinct candidates, verify the best witness independently, and preserve its generating rule. Optimality needs its own argument.
 
 For pattern discovery, record what data suggested the conjecture and reserve unseen cases. Choose a family where competing invariants disagree; seek a structural explanation.
