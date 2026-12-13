@@ -6,6 +6,8 @@ Use this local Git repository to start an independent research project. It inclu
 
 ## License and research ownership
 
+Template copyright © 2026 Joshua Campbell (ThingEngineer).
+
 The [MIT License](LICENSE) covers the Banach’s Table template, including its code, prompts, documentation and forms. Keep the copyright and permission notices in copies or substantial portions of the template. Citing Banach’s Table in a paper is welcome and optional.
 
 Using the template does not automatically license independently created proofs, manuscripts, datasets or code under MIT. You can keep research private. Before sharing, confirm who holds the rights, check contributor agreements and third-party restrictions, and state which terms apply to each output.

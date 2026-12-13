@@ -2,7 +2,7 @@
 
 A playbook for AI-assisted mathematical research
 
-13 December 2026
+Joshua Campbell (ThingEngineer) · 13 December 2026
 
 The human owner chooses the question and decides who can assign work. With that authority, the Lab Orchestrator assigns each lead a bounded investigation, called a card. The Main Research Lead tackles the primary question. The Exploratory Research Lead follows promising side results on a separate budget. Each lead returns evidence for independent review.
 

@@ -99,5 +99,5 @@ def footer(canvas, doc):
     canvas.drawString(45,23,"Banach’s Table   /   Research lab architecture")
     canvas.drawRightString(567,23,str(doc.page))
 doc = SimpleDocTemplate(str(source.with_suffix(".pdf")), pagesize=letter, title="Banach’s Table: A playbook for AI-assisted mathematical research",
-                        leftMargin=43,rightMargin=43,topMargin=38,bottomMargin=49)
+                        author="Joshua Campbell (ThingEngineer)", leftMargin=43,rightMargin=43,topMargin=38,bottomMargin=49)
 doc.build(story,onFirstPage=footer,onLaterPages=footer)
