@@ -4,19 +4,24 @@ An AI-assisted research lab template for people who bring different methods to t
 
 Use this local Git repository to start an independent research project. It includes operating instructions, empty records, five session prompts, and the [illustrated guide](docs/research-workflow.pdf). Read or edit the [Markdown guide](docs/research-workflow.md).
 
-## License and research ownership
+## Set up with an AI agent
 
-Template copyright © 2026 Joshua Campbell (ThingEngineer).
+Paste this message into an AI agent that can run Git and Python on your computer. Add any details you already know, such as your research question, project name, folder or budget.
 
-The [MIT License](LICENSE) covers the Banach’s Table template, including its code, prompts, documentation and forms. Keep the copyright and permission notices in copies or substantial portions of the template. Citing Banach’s Table in a paper is welcome and optional.
+```text
+Set up a new research lab for me using https://github.com/ThingEngineer/banachs-table-template
+Read AGENTS.md and follow docs/agent-setup.md. Ask for missing details, create the
+project, run the checks and start the Main Research Lead. Keep my work local and
+private. Show me the founding research plan for approval before starting the search.
+```
 
-Using the template does not automatically license independently created proofs, manuscripts, datasets or code under MIT. You can keep research private. Before sharing, confirm who holds the rights, check contributor agreements and third-party restrictions, and state which terms apply to each output.
+A broad topic is enough. For example, “Survey graph coloring and help me choose a question” starts a research request. If you already know the exact question, tell the agent to use it as your primary directive. If you used GitHub’s **Use this template**, give the agent your new repository or checkout too.
 
-Record ownership, credit and release decisions in the [playbook](PLAYBOOK.md). When adapting this README, retain the template notice and describe the terms for your own materials separately.
+The [agent setup instructions](docs/agent-setup.md) cover both paths. You should get a project folder, a verified local commit and a proposal for the first research session.
 
 ## Create a project
 
-Use Git and Python 3.9 or later. Configure a local Git author identity before starting. From the template root, run **one** of the commands below. Replace the example text, budget and destination. The destination must be new, under an existing directory outside any Git checkout. The command clones the committed template, removes its remote and commits your intake locally.
+For **manual setup**, use Git and Python 3.9 or later. Configure a local Git author identity before starting. From the template root, run **one** of the commands below. Replace the example text, budget and destination. The destination must be new, under an existing directory outside any Git checkout. The command clones the committed template, removes its remote and commits your intake locally.
 
 ```sh
 python3 scripts/new_project.py ../my-lab --name "My Lab" --directive "The specific question I want to pursue" --budget "Two hours for founding research, local compute only"
@@ -51,3 +56,13 @@ Run `python3 scripts/check_calibration.py` for a synthetic example of a checker 
 For editorial updates, edit the prose in docs/research-workflow.md and the individual files in prompts/. With ReportLab installed, `python3 scripts/render_guide.py` refreshes the embedded prompt copies and exports the PDF. The diagram has a Mermaid representation in the guide and a drawing in the renderer; update both when changing the architecture.
 
 For ongoing projects consult the [session operating protocol](protocols/sessions.md) and [session roster](research/session-roster.md) before monitoring, dispatch or transfer.
+
+## License and research ownership
+
+Template copyright © 2026 Joshua Campbell (ThingEngineer).
+
+The [MIT License](LICENSE) covers the Banach’s Table template, including its code, prompts, documentation and forms. Keep the copyright and permission notices in copies or substantial portions of the template. Citing Banach’s Table in a paper is welcome and optional.
+
+Using the template does not automatically license independently created proofs, manuscripts, datasets or code under MIT. You can keep research private. Before sharing, confirm who holds the rights, check contributor agreements and third-party restrictions, and state which terms apply to each output.
+
+Record ownership, credit and release decisions in the [playbook](PLAYBOOK.md). When adapting this README, retain the template notice and describe the terms for your own materials separately.

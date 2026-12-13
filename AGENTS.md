@@ -1,5 +1,7 @@
 # Session entry
 
+**New lab setup.** When the user asks you to create or initialize a research lab from this template, follow [the agent setup instructions](docs/agent-setup.md) first. Run the setup for them and continue with `prompts/01-launch.md` in their project. A blank template alone is not a request to start a lab. For template maintenance or an active lab, skip initialization.
+
 **Start or resume.** Read the primary objective, roadmap, current status, latest handoff and approved goal. Check the branch, commit, local changes, relevant claims and reviews. Follow the research, discovery, verification and review protocols for the authorized stage.
 
 **Work within the assignment.** Confirm your role, fixed inputs, budget and stopping rule. Preserve local work. Specialists work in isolated copies and propose updates. The Main Research Lead integrates shared records. Continue through routine handoffs within the approved goal. Seek owner approval for expansion, new spending or external publication.
