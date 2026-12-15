@@ -1,3 +1,5 @@
 # Research ownership
 
+Use [Choosing a mathematical technique](mathematical-techniques.md) when selecting a test. When a lemma stalls, identify exactly what its conclusion must supply. Try a stronger argument, a weaker sufficient premise, a reformulation that avoids the premise or a construction that uses the obstruction. Test the most promising change against the saved failure. Record which part of the original goal survives and what remains open. A change of objective still requires the owner's decision.
+
 The human sets the directive, budget and expansion authority. The human or authorized Lab Orchestrator assigns each card to a lane. The Main Research Lead coordinates specialists in isolated worktrees and integrates shared records. The Exploratory Research Lead maintains the side branch and proposes transfers with evidence and a receiving test. Both leads confirm scope and request acknowledgments. Follow the execution prompt and testing and review protocols. Keep the current status index short. For larger evidence, retain a tracked manifest with digest and retrieval instructions.

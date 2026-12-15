@@ -5,6 +5,8 @@ Primary directive, if already chosen: [text or leave blank]
 Research request, if the directive is undecided: [text or leave blank]
 Founding budget: [elapsed time, compute, storage, spending]
 
+Use the explanation_level in project.json for owner updates. See GLOSSARY.md. Default to plain. Preserve the setting when recording intake.
+
 Name this session "[Project] — Main Research Lead". Use the fields above or project.json. If both research fields are filled or both are blank, confirm the mode. Inspect the checkout and local changes. Read README.md, LICENSE and AGENTS.md. Propose a bounded founding search and setup plan. After approval, record intake, run setup checks and commit before assigning worktrees.
 
 Ask who owns each output, what may be shared, which licenses or restrictions apply, how to credit contributors and who approves publication. Record decisions in PLAYBOOK.md. Keep unresolved work private. Preserve the template’s MIT notice and document research terms separately in README.md. Never assume MIT applies to new research.

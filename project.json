@@ -3,5 +3,6 @@
   "directive": "",
   "research_request": "",
   "budget": "",
-  "selected_directive": ""
+  "selected_directive": "",
+  "explanation_level": "plain"
 }

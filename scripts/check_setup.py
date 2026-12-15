@@ -3,16 +3,24 @@ import json
 from pathlib import Path
 import sys
 
+# Isolated Python omits the script directory from the module search path.
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from explanation_level import saved_level
+
 root = Path(__file__).resolve().parents[1]
 def check(condition, message):
     if not condition:
         sys.exit(message)
 
-for path in ("README.md", "AGENTS.md", "PLAYBOOK.md", "RESEARCH_STATUS.md", "HANDOFF.md",
+for path in ("README.md", "AGENTS.md", "GLOSSARY.md", "PLAYBOOK.md", "RESEARCH_STATUS.md", "HANDOFF.md",
              "research/roadmap.md", "templates/investigation.md", "templates/publication.md",
              "docs/research-workflow.md", "docs/research-workflow.pdf"):
     check((root / path).is_file(), f"Missing {path}")
 intake = json.loads((root / "project.json").read_text())
+try:
+    level = saved_level(intake)
+except ValueError as error:
+    sys.exit(str(error))
 keys = ["name", "budget", "directive", "research_request", "selected_directive"]
 check(all(isinstance(intake.get(k), str) for k in keys), "Invalid intake fields")
 if any(intake[k].strip() for k in keys):
@@ -43,3 +51,4 @@ claims = {item["id"] for item in groups["claims"]}
 for edge in groups["dependencies"]:
     check(all(edge.get(k) in claims for k in ("premise", "conclusion")), f"Unknown claim: {edge['id']}")
 print(f"Setup checks passed ({mode}).")
+print("Explanation level:", level)

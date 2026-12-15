@@ -4,9 +4,27 @@ An AI-assisted research lab template for people who bring different methods to t
 
 Use this local Git repository to start an independent research project. It includes operating instructions, empty records, five session prompts, and the [illustrated guide](docs/research-workflow.pdf). Read or edit the [Markdown guide](docs/research-workflow.md).
 
+New to research? The [glossary](GLOSSARY.md) translates common updates, explains math symbols and shows what agents mean by words like “witness,” “review” and “handoff.”
+
+## Choose an explanation level
+
+Tell the agent **“Set this project's explanation level to plain.”** This changes the saved default for updates, decisions and results. Say **“Explain just this one like I’m five”** for a single answer. [Compare the same finding at all five levels](GLOSSARY.md#explanation-levels).
+
+| Level | What to expect |
+| --- | --- |
+| `eli5` | Everyday words, one small example and one idea at a time. |
+| `plain` (default) | The result and why it matters, with unfamiliar terms explained. |
+| `guided` | A step-by-step explanation that introduces the math and symbols as you go. |
+| `technical` | Standard notation, key steps and assumptions for a reader familiar with the subject. |
+| `expert` | A concise mathematical statement, proof idea, scope and unresolved steps. |
+
+The setting lives in [project.json](project.json) as `"explanation_level": "plain"`. It applies to this project copy. It changes wording only. Proofs, checks, budgets and permissions stay the same.
+
+To check the setting yourself, run `python3 scripts/explanation_level.py` from the project folder. To change it, run `python3 scripts/explanation_level.py guided`, replacing `guided` with your choice. The command updates the local file. It does not commit or share it.
+
 ## Set up with an AI agent
 
-Paste this message into an AI agent that can run Git and Python on your computer. Add any details you already know, such as your research question, project name, folder or budget.
+Paste this message into an AI agent that can run Git and Python on your computer. Add any details you already know, such as your research question, project name, folder, budget or explanation level.
 
 ```text
 Set up a new research lab for me using https://github.com/ThingEngineer/banachs-table-template
@@ -31,6 +49,8 @@ python3 scripts/new_project.py ../my-lab --name "My Lab" --directive "The specif
 python3 scripts/new_project.py ../my-lab --name "My Lab" --request "Survey this area and identify a worthwhile open question" --budget "Two hours for the landscape review, local compute only"
 ```
 
+Add `--explanation-level guided` to either command to choose a level at creation. Otherwise the project inherits the template setting.
+
 Open the new directory as a project. Start the Main Research Lead with [the launch prompt](prompts/01-launch.md). Use the intake in project.json or fill the prompt's fields directly. In request mode the owner selects the directive after seeing the research options. For a shared Git bundle, first run `git clone research-lab-template.bundle research-lab-template` and enter that folder.
 
 ## Reproduce setup
@@ -50,6 +70,10 @@ Read [session entry](AGENTS.md), [playbook](PLAYBOOK.md), [roadmap](research/roa
 | [5 · Steer](prompts/05-progress.md) | Lab Orchestrator | Start before delegated dispatch and reuse at closeout. The human retains dispatch in advisory mode. |
 
 Shared protocols and research card templates are under protocols/ and templates/. Start the publication record as soon as a claim survives serious challenge.
+
+When a proof stalls, use [Choosing a mathematical technique](protocols/mathematical-techniques.md) to find a test that could change the next decision. Try giving a method free help, changing one assumption or turning a counterexample into a new construction. Record the prediction on the [investigation card](templates/investigation.md). At the five-card checkpoint, distinguish what the lab established, which choice changed and what it can now do toward the original goal.
+
+For a workflow comparison, use the [practice questions](docs/trial-questions.md) and keep the [grader's key](docs/trial-key.md) separate. Run `python3 scripts/check_techniques.py` to replay finite examples. Use unseen tasks for an actual comparison.
 
 Run `python3 scripts/check_calibration.py` for a synthetic example of a checker catching a boundary error. Project-specific scientific calibration still requires two controls chosen for the actual research method. See [testing](protocols/testing.md), [workflow evaluation](protocols/evaluation.md), and the [trial worksheet](templates/workflow-trial.md).
 
