@@ -8,7 +8,7 @@ Banach's table evokes researchers returning to a shared book of problems. Tesla 
 
 Let maintainers register a repository and the branch they want indexed. Show the source commit and last successful check. Give separate views for reviewed proofs, formally checked statements, independently reproduced results and novelty assessments. Keep the original theorem, hypotheses, evidence and review one click away. Attribute verification to the checker and the exact statement it checked. For possible new mathematics, show the closest known result and the outstanding priority question. If a claim is withdrawn or narrowed, update its standing and preserve the history.
 
-Count a result once across forks, mirrors, alternate proofs and later formalizations of the same proposition. Credit distinct proofs and independent verification on the result's page. Use separate rankings for mathematical contributions, recent substantive activity and breadth of human participation. Display the time window, counting rule and evidence behind each number. This gives a solo researcher a meaningful activity ranking alongside large groups. Commit splitting, bot traffic and self-approval earn no extra credit.
+Group related results across forks, mirrors and later formalizations. Credit distinct proofs, explanations and independent verification on the result's page. Show what another person could understand or do with each contribution. A short proof that a student can reuse and a counterexample found by hand deserve visibility alongside large computations. Activity counts describe workload and participation. They cannot measure mathematical value.
 
 ## A scheduled collaboration check
 

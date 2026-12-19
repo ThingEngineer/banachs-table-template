@@ -23,6 +23,8 @@ Edit the files, run the relevant replays and inspect `git diff --check`. Stage e
 
 ## Credit follows the work
 
+In the existing contribution note, distinguish people's work from AI assistance. For example, “A student suggested the boundary case. An AI assistant wrote the enumeration script. The student checked the smallest case by hand.” Link the evidence for the actual roles and checks. Respect the project's privacy and attribution agreements.
+
 For every paper candidate, keep a contribution record with each person's Git handle or other agreed identifier, preferred publication name, the contribution, its PR or evidence link, and which part of the paper uses it. Include counterexamples, decisive questions, experiments, software, proofs and corrections. Invite contributors to correct omissions and confirm how they want to be identified. A person may use several accounts; an automated account may represent work by several people.
 
 The project's commitment is to include each consenting contributor whose work led to a paper by name in that paper. At manuscript handoff, propose the author list and contribution statement with those people. Agree on byline, order, acknowledgments, responsibility for the final text and any venue requirements before submission. Record the decision and unresolved credit questions. A PR reviewer should be able to trace a contribution after a branch is deleted or a project combines with another one.

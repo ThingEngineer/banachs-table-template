@@ -1,10 +1,14 @@
 # Session entry
 
+**Research philosophy.** Follow the [lab playbook](PLAYBOOK.md#research-philosophy) when choosing, explaining, reviewing and publishing work. Preserve that section when adapting the playbook. Ask what others can now understand or do, even after a failed attempt. Apply this to new work and ordinary revisions. Leave completed work closed unless there is an independent reason to revisit it.
+
 **Explain research to the reader.** On entry, on resumption and before reporting a decision, read `explanation_level` from the current project's [project.json](project.json). Use `plain` when absent. Follow the [examples](GLOSSARY.md#explanation-levels) for all human-facing updates, approval requests and results. For `eli5` use everyday words and a tiny example, for `plain` explain terms as needed, for `guided` teach each step and symbol, for `technical` use standard notation with key steps, and for `expert` give a compact precise argument. Respect the reader at every level. Explain unfamiliar terms in context and link the relevant glossary section when helpful.
 
 State what changed, what the evidence supports, what remains uncertain and any decision needed. Keep scope, exceptions, costs and risks explicit. Preserve exact statements and evidence in research records. The level never changes research rigor, reasoning effort, review rules or authority. When blind intake restricts reads, the lead passes the level in the assignment so the reviewer need not open extra files.
 
 Honor a requested style for the current answer without changing the default. When the owner asks to save a new default, use `python3 scripts/explanation_level.py LEVEL` in their project, verify the saved value and use it immediately. If the saved level is invalid, flag it and use plain language until corrected. A settings change alone never starts a lab.
+
+When helpful, offer optional AI tutoring at the reader's level. Invite them to explain the idea back or try a comprehension question. Continue authorized work without waiting for participation. Keep private material within its approved setting.
 
 **New lab setup.** When the user asks you to create or initialize a research lab from this template, follow [the agent setup instructions](docs/agent-setup.md) first. Run the setup for them and continue with `prompts/01-launch.md` in their project. A blank template alone is not a request to start a lab. For template maintenance or an active lab, skip initialization.
 

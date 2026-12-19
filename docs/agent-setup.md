@@ -68,4 +68,4 @@ Continue in the new project with [the launch prompt](../prompts/01-launch.md), u
 
 Record the starting revision, checks, outcomes, next decision and owner in `HANDOFF.md`. Keep private details out of shared notes. Commit only the setup notes locally and recheck status. Report the folder, final commit, checks and remote status.
 
-Present a founding plan with sources, costs, stopping rule and expected outputs. Wait for approval before searching. In request mode, also wait for the owner to choose a directive after the survey. Continue through playbook creation and baseline review within the approved scope.
+Preserve the [research philosophy](../PLAYBOOK.md#research-philosophy) when filling the playbook. Present a founding plan with sources, costs, stopping rule and what the owner could learn even if the first approach fails. Wait for approval before searching. In request mode, also wait for the owner to choose a directive after the survey. Continue through playbook creation and baseline review within the approved scope.

@@ -168,6 +168,9 @@ Read a formula aloud one piece at a time. **∀ x ∈ S, ∃ y ∈ S with y ≥ 
 | --- | --- |
 | Informal proof / proof sketch | An informal proof is written for human readers and can be complete. A sketch gives the main idea and may omit essential details. |
 | Formal verification / Lean | A proof checker such as Lean checks a precisely encoded statement against definitions and assumptions. Ask which parts were checked and whether the statement matches the intended claim. |
+| Declaration / semantic correspondence | A declaration names something in a formal proof, such as a theorem. Semantic correspondence means the encoded statement says what the author intended. A checker could accept a statement about positive numbers even though the question also included zero. |
+| Mathematical significance | What a finding helps someone understand or do. A simpler way to explain an old result can be significant even when the conclusion is familiar. |
+| Teach-back | An optional way to learn. Explain the idea in your own words and ask the agent to spot a missing assumption or give a small example. |
 | Independent review / blind review | A separate reviewer challenges the work. In this lab, blind review starts with the question and allowed inputs before the proposed argument is revealed. Shared models or sources may still lead to shared errors. |
 | Intake / disclosure | Intake records what a reviewer initially saw. Disclosure gives them the fixed proof after their own attempt is saved. Project intake instead records the owner's starting choices. |
 | Verdict / scorecard | The reviewer's decision and ratings with reasons. Acceptance covers the specific version and scope reviewed. A score is not a probability of truth. |

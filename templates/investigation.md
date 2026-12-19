@@ -2,7 +2,7 @@
 
 Owner, lane, authorization, base commit and dependencies:
 Precise question, quantifiers and fixed model:
-Primary obstacle changed by this answer:
+What could someone learn or do next, even if this route fails?
 Closest result and missing implication:
 Competing explanations and cheapest distinguishing test:
 Decision after proof / counterexample / prior derivation:
@@ -22,7 +22,7 @@ Use the relevant lines from [Choosing a mathematical technique](../protocols/mat
 ## Result and review
 Record the strongest adversarial case and what it separates, including failures that survive a proposed repair. Link the search by proof mechanism or its coverage gap. After disclosure, credit any independent improvement and give its separate test and review status.
 
-What changed mathematically, which choice changed and what can we now do toward the original objective? State any remaining assumption, cost or construction explicitly.
+Explain the central insight, why it matters and what someone can reuse. Include the scope of a negative result. What choice changed and what can we now do toward the objective? State any remaining assumption, cost or construction explicitly. For substantial results, link the explanation in the [proof notes](../protocols/research.md#explain-and-simplify-significant-work) instead of repeating it here.
 
 Record scope, first unresolved step, minimal witness, commands, costs including failures, reviewer inputs and shared dependencies, evidence, impacted records and next decision.
 

@@ -6,6 +6,10 @@ Use this local Git repository to start an independent research project. It inclu
 
 New to research? The [glossary](GLOSSARY.md) translates common updates, explains math symbols and shows what agents mean by words like “witness,” “review” and “handoff.”
 
+## Research philosophy
+
+The purpose of mathematical research is to advance knowledge and understanding. A single example that explains why a promising shortcut fails can save another researcher weeks of work. Every lab inherits the [research philosophy in the playbook](PLAYBOOK.md#research-philosophy). Start with a question you can investigate with the time and tools you have.
+
 ## Choose an explanation level
 
 Tell the agent **“Set this project's explanation level to plain.”** This changes the saved default for updates, decisions and results. Say **“Explain just this one like I’m five”** for a single answer. [Compare the same finding at all five levels](GLOSSARY.md#explanation-levels).
@@ -19,6 +23,8 @@ Tell the agent **“Set this project's explanation level to plain.”** This cha
 | `expert` | A concise mathematical statement, proof idea, scope and unresolved steps. |
 
 The setting lives in [project.json](project.json) as `"explanation_level": "plain"`. It applies to this project copy. It changes wording only. Proofs, checks, budgets and permissions stay the same.
+
+For optional AI tutoring, try **“Walk me through one small example. Let me explain it back, then ask me one question about where the argument could fail.”** You can skip this or stop at any time. It never holds up research or publication.
 
 To check the setting yourself, run `python3 scripts/explanation_level.py` from the project folder. To change it, run `python3 scripts/explanation_level.py guided`, replacing `guided` with your choice. The command updates the local file. It does not commit or share it.
 

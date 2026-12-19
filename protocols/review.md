@@ -10,6 +10,21 @@ After checking the phase-one commit and its ancestry, disclose the fixed scienti
 
 ## During fixed review
 
+Only after the blind challenge is frozen and disclosure is authorized, point the reviewer to the exact statement, central step, changed dependencies, strongest objection and shortest decisive replay. Reuse existing links. In the usual report, flag a step that could be clearer, what a reader can reuse and why it matters. Prioritize findings that change the verdict or save future readers work. Keep editorial suggestions separate from mathematical defects.
+
+Use the evidence that applies. Keep these judgments distinct in the existing report and any publication summary. A missing check remains unverified.
+
+| Question | Evidence to cite |
+| --- | --- |
+| Is the mathematics correct? | Argument, hypotheses, counterexamples considered and remaining gaps. |
+| What was formally verified? | Exact declarations checked, assumptions, tool version and replay scope. |
+| Does the formal statement mean what was intended? | A translation back to mathematics, including quantifiers, definitions and boundary cases. |
+| What did independent review establish? | Reviewer, fixed version, verdict, shared inputs and limits of independence. |
+| What appears original? | Closest primary source, derivation or first additional step, and gaps in coverage. |
+| Why is it significant? | The explanation, capability or decision the result changes for someone else. |
+
+Use the existing scorecard and approval process. Outside feedback is welcome when authorized and remains optional.
+
 Challenge the [decisive source lemma](mathematical-techniques.md#5-does-the-borrowed-lemma-still-apply-on-the-next-step) under its own hypotheses and then under the proposed use. Check intermediate states for repeated applications. Distinguish a false lemma, an unsupported proof step, a different source version and a misuse. Preserve the witness, trace affected claims and identify the weakest sufficient repair. Test that repair against the old failure and a positive control under fresh review.
 
 After disclosure, [compare the derivations](mathematical-techniques.md#4-what-did-the-independent-argument-do-better) for scope, assumptions, proof simplicity, size, constants and reusable steps. Check whether the best parts compose. Credit each contribution. Send a promising improvement to the side board with a test and its own review status. The verdict covers only the frozen subject.
