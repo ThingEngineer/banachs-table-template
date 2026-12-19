@@ -14,7 +14,7 @@ Once in each five-card block per lane, before selecting a card, have the lane le
 
 At the checkpoint cite all five decisions in the lane handoff. Compare continuing, a technically different attack and parking. For each live route give the weakest missing implication, its relevance to the objective, and a bounded test that would change the choice. For parking give a reopening condition. Record the reason for choosing and what would reverse it. When a key lemma stalls, translate it into another field's terms and try the cheapest separating example.
 
-Grant the five reviewed outcomes together, retaining their assumptions and costs. What can we now do toward the primary objective that we could not do before? Separate [mathematical, strategic and objective progress](mathematical-techniques.md#6-what-can-we-now-do-for-the-primary-objective). Cite evidence for each or say none is demonstrated. Identify the first remaining obstacle. An equivalence still needs a way to decide one side. Use this assessment to choose the next test.
+Grant the five reviewed outcomes together, retaining their assumptions and costs. What do we understand better, and what can we now do toward the primary objective? Separate [mathematical, strategic and objective progress](mathematical-techniques.md#6-what-can-we-now-do-for-the-primary-objective). Cite evidence for each or say none is demonstrated. Identify the first remaining obstacle. An equivalence still needs a way to decide one side. Choose the next test for its likely insight and usefulness even if it fails. Card counts set the review schedule only.
 
 ## Safe renewal
 

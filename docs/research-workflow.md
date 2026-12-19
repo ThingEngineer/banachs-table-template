@@ -2,7 +2,9 @@
 
 A playbook for AI-assisted mathematical research
 
-Joshua Campbell (ThingEngineer) · 13 December 2026
+Joshua Campbell (ThingEngineer)
+
+**The purpose of mathematical research is to advance knowledge and understanding.** We measure progress by the understanding and possibilities our work creates. See the research philosophy in PLAYBOOK.md.
 
 The human owner chooses the question and decides who can assign work. With that authority, the Lab Orchestrator assigns each lead a bounded investigation, called a card. The Main Research Lead tackles the primary question. The Exploratory Research Lead follows promising side results on a separate budget. Each lead returns evidence for independent review.
 
@@ -96,10 +98,18 @@ Open GLOSSARY.md in the project folder. Use Find to look up words like “conjec
 
 The saved choice is explanation_level in project.json. From the project folder, run python3 scripts/explanation_level.py to read it. Add the desired level to change it, as in python3 scripts/explanation_level.py guided. For a new lab, scripts/new_project.py accepts --explanation-level guided.
 
+### What can someone else use?
+
+A prime search can keep 2 and skip every larger even number because each has 2 as an extra factor. Try that rule on 2 through 10. It leaves 2, 3, 5, 7 and 9. Since 9 = 3 × 3, the shortcut can eliminate some candidates but cannot certify all the survivors.
+
+For optional AI tutoring, try “Let me explain why we kept 2. Then ask me why 9 matters.” You can skip the exercise without affecting research, review or publication.
+
 ## A reusable AGENTS.md
 
 The template includes these instructions at its root. Adapt the links as the lab evolves. Keep standing instructions here and the details of each investigation in its own brief.
 
+> **Research philosophy.** Keep the philosophy in PLAYBOOK.md. Explain what others can learn or reuse, including informative failures. Use existing records and reserve detailed explanations for significant findings and paper candidates.
+>
 > **New lab setup.** When the owner asks to start a lab, follow docs/agent-setup.md and use prompts/01-launch.md in the new project. Resume existing work from the saved intake. Skip initialization during template maintenance.
 >
 > **Explain research to the reader.** Read explanation_level from project.json and use the examples in GLOSSARY.md. Default to plain. Adapt updates and decisions while preserving assumptions, uncertainty and exact evidence. Honor one-time requests without changing the saved preference.
@@ -138,6 +148,8 @@ The human owner can retain dispatch or delegate it to one **Lab Orchestrator**. 
 
 **Monitor the assigned turn.** A normal wait timeout continues the watch. After a wait tool error, read the affected threads directly for the rest of that turn, about 30 seconds apart while active. Back off if a read fails. Act on confirmed completion or an attention request. Record the mandate, live turns, counters and transfers in research/session-roster.md. Full procedures are in protocols/sessions.md.
 
+**Help readers check the proof.** During drafting or revision, give a significant proof one bounded simplification pass. Recheck changes and dependencies. For formal work connect the central steps to named declarations, assumptions, verified scope and gaps. Explain why the encoded statement captures the intended claim.
+
 **Check the reviewer’s intake.** Give a fresh reviewer the statement and permitted premises. The responsible lead checks the actual assignment, visible context and reads. Freeze the independent challenge before disclosing the fixed subject and proposed records. Qualify an exposed attempt and replace the blind reviewer. Verify the signed verdict and scorecard, replay decisive evidence at integration, and archive the reviewer once its obligations are discharged.
 
 ## Choose the next test
@@ -148,7 +160,7 @@ Run scripts/check_calibration.py to see a small counting oracle reject a faulty 
 
 **When a proof stalls**, choose a worked example in protocols/mathematical-techniques.md. If two entries tie for the maximum, discarding one preserves the largest value but may lose a required index. What must the proof preserve? Change one assumption and try to separate the two claims. Before optimizing a method, give it free help and ask whether even that version could reach the target.
 
-**When the method becomes clear**, search again by its underlying argument using permitted public terms. Challenge the most important borrowed lemma on intermediate states. After blind review, compare independent constructions for improvements and review any stronger version separately.
+**Once the method is clear**, search by its mechanism using public terms. Challenge borrowed lemmas on intermediate states. After blind review compare constructions, flag unclear steps and assess usefulness. Review stronger versions separately.
 
 **At the five-card checkpoint**, grant all reviewed results with their stated costs and assumptions. What can the lab now do toward its original goal? Separate mathematical findings, changes of strategy and concrete progress toward the objective. Name the remaining obstacle.
 
@@ -160,7 +172,7 @@ Independently created research can have separate terms. For example, a lab can r
 
 ## Working at a shared table
 
-Follow CONTRIBUTING.md for topic branches, pull requests, scientific re-review and merge conflicts. Trace each paper contribution from the person and PR to the result it supports. Confirm names, credit and responsibilities with the contributors before submission.
+Group related findings in one paper. Refresh primary sources before publication. Credit inherited ideas, adaptations and rediscoveries separately from new steps. Follow CONTRIBUTING.md to trace human contributions and confirm credit. Disclose AI roles, resources and actual checks.
 
 ## Evaluate a change in methods
 
@@ -181,15 +193,15 @@ Use 1 once, 2 at founding and major refreshes, 3 per card and 4 for publication 
 >
 > Use the explanation_level in project.json for owner updates. See GLOSSARY.md. Default to plain. Preserve the setting when recording intake.
 >
-> Name this session "[Project] — Main Research Lead". Use the fields above or project.json. If both research fields are filled or both are blank, confirm the mode. Inspect the checkout and local changes. Read README.md, LICENSE and AGENTS.md. Propose a bounded founding search and setup plan. After approval, record intake, run setup checks and commit before assigning worktrees.
+> Start "[Project] — Main Research Lead". Use the fields above or project.json. Confirm the mode if both research fields are filled or both empty. Check local changes. Read README.md, LICENSE, AGENTS.md and the research philosophy in PLAYBOOK.md. Propose a bounded founding search and setup plan. After approval, record intake, run setup checks and commit before assigning worktrees.
 >
 > Ask who owns each output, what may be shared, which licenses or restrictions apply, how to credit contributors and who approves publication. Record decisions in PLAYBOOK.md. Keep unresolved work private. Preserve the template’s MIT notice and document research terms separately in README.md. Never assume MIT applies to new research.
 >
-> Preserve a declared directive verbatim. For an open request, survey the field first. Offer two or three feasible directives or explain why fewer qualify. Compare prior results, obstacles, baselines, value, limits and costs. Recommend one and record the options. Wait for the owner’s choice before adopting a directive or starting an investigation.
+> Preserve a declared directive verbatim. For an open request, survey the field first. Offer two or three feasible directives or explain why fewer qualify. Compare prior results, obstacles, baselines, limits, costs and what each route could teach even if it fails. Recommend one and record the options. Wait for the owner’s choice before adopting a directive or starting an investigation.
 >
-> Name the founding specialist "[Project] — Literature & Foundations". Give it the committed base, budget and stopping rule. Inspect original papers, recent discoveries, corrections, neighboring methods, proofs, datasets, code and benchmarks as relevant. Follow citations back to foundations and forward to contrary results. Log dates, queries, gaps, versions and exact assumptions. Once the directive is settled, focus the review on it and reuse the landscape evidence. Return the closest theorem, a case it settles, the smallest meaningful case left open, and a plausible failure when an assumption is removed.
+> Give "[Project] — Literature & Foundations" the committed base, budget and stopping rule. Inspect original papers, recent discoveries, corrections, neighboring methods, proofs, datasets, code and benchmarks as relevant. Follow citations back to foundations and forward to contrary results. Log dates, queries, gaps, versions and exact assumptions. Refocus the survey on the chosen directive. Return the closest theorem, a case it settles, the smallest meaningful case left open, and a plausible failure when an assumption is removed.
 >
-> Save the dated brief under research/discoveries/. Fill PLAYBOOK.md with the selected directive, evidence-linked obstacles, competing approaches, choice and reversal condition, baseline, resources, stages, evidence standards and review gates. Update project.json, the roadmap, status and handoff. Commit this checkpoint. Have a fresh session follow the README from a clean checkout and identify the next action and approval owner. Fix gaps and replay. Present the playbook and baseline for approval. Before original investigation, calibrate the scientific checker on a known result and a plausible false variant with expected decisions frozen. Record both outcomes. Submit one bounded card for approval.
+> Save the dated brief under research/discoveries/. Keep the philosophy. Complete PLAYBOOK.md with the selected directive, evidence-linked obstacles, competing approaches, choice and reversal condition, baseline, resources, stages, evidence standards and review gates. Update project.json, the roadmap, status and handoff. Commit this checkpoint. Have a fresh session replay the README in a clean checkout and identify the next action and approver. Fix gaps and retest. Present the playbook and baseline for approval. Before original investigation, calibrate the scientific checker on a known result and a plausible false variant with expected decisions frozen. Record both outcomes. Submit one bounded card for approval.
 >
 > Follow research/session-roster.md. Use isolated worktrees and confirm assignments. Integrate shared records. Give "[Project] — Exploratory Research Lead" its own board and budget for approved side work. Open a fresh "[Project] — Independent Review · [card ID]" for each significant claim. Identify the integration owner. Follow CONTRIBUTING.md for branches, PRs, conflicts and paper credit.
 >
@@ -197,41 +209,43 @@ Use 1 once, 2 at founding and major refreshes, 3 per card and 4 for publication 
 
 ### 2. Literature Watch — assess recent discoveries
 
-> Use the explanation_level in project.json for owner updates. See GLOSSARY.md. Name this session "[Project] — Literature Watch". Read the objective, active obstacles, dependencies, side board, founding literature brief and previous coverage log. Build on that record. At the start of each major cycle, scan relevant primary literature across the preceding 24 months, prioritizing the last 90 days. Set a time and selection cap before searching. Include neighboring fields when a specific method could transfer.
+> Use the explanation_level in project.json for owner updates. See GLOSSARY.md. Name this session "[Project] — Literature Watch". Read the objective, obstacles, dependencies, side board, founding brief and coverage log. Cap time and selections first. Each major cycle scan primary work from the last 24 months, emphasizing the last 90 days. Include neighboring fields for specific transfers.
 >
-> For each credible lead, inspect the original paper or artifact. Record author, date, version, source, exact statement, assumptions, publication status and corrections. Compare it with what the lab already knows. Identify the affected claim or side lead, the proposed transfer, a reason it could fail and one falsifiable check. Flag changed premises and trace their downstream claims.
+> For each credible lead, inspect the original paper or artifact. Record author, date, version, source, exact statement, assumptions, publication status and corrections. Compare with lab knowledge. Name the affected claim or side lead, proposed transfer, failure mode and falsifiable test. Flag changed premises and trace their downstream claims.
 >
 > Return a short ranked brief and dated coverage log, including gaps, inaccessible sources and negative searches. Send proposed updates to the Main Research Lead and flag changed assumptions for the Lab Orchestrator or human dispatcher. Leave application to the assigned specialist. An empty shortlist is a valid outcome.
 >
-> Refresh changed sources and dependencies. Once the proof method emerges, search again within budget by mechanism, equivalent formulations and intermediate lemmas. Use permitted public terms only. Follow protocols/discovery.md. Match definitions, attempt the derivation and record existing steps, the first gap and any change in credit.
+> Refresh changed sources and dependencies. Once the proof method emerges, search again within budget by mechanism, equivalent formulations and intermediate lemmas. Use permitted public terms only. Follow protocols/discovery.md. Match definitions and attempt the derivation. Distinguish inherited steps, adaptations, rediscoveries and potentially original work. Update credit.
 
 ### 3. Research leads — investigate one approved question
 
-> Use the explanation_level in project.json for owner updates. See GLOSSARY.md. Resume “[Project] — Main Research Lead” or “[Project] — Exploratory Research Lead” for the assigned lane. Check the roster and direction checkpoint before dispatch. Use [base commit] and [approved question and budget]. Read the playbook, dependencies, previous attempts and handoff. State the exact claim, closest result and decision changed by a proof, counterexample or prior derivation. Reserve review time.
+> Use the explanation_level in project.json for owner updates. See GLOSSARY.md. Resume “[Project] — Main Research Lead” or “[Project] — Exploratory Research Lead” for the assigned lane. Check the roster and direction checkpoint before dispatch. Use [base commit] and [approved question and budget]. Read the playbook, dependencies, past attempts and handoff. State the exact claim, closest result and decision changed by a proof, counterexample or prior derivation. Reserve review time.
 >
-> Choose a relevant technique from protocols/mathematical-techniques.md. Freeze the cheapest decisive test in templates/investigation.md using protocols/testing.md. Try free help before optimizing or change one quantifier to expose a hidden assumption. For a stalled lemma, try bypassing the premise, using the obstruction or translating it into another field. Test a small separating case.
+> Use protocols/mathematical-techniques.md and protocols/testing.md. Freeze the cheapest decisive test in templates/investigation.md. Try free help before optimizing or change a quantifier. For a stalled lemma, bypass a premise, use the obstruction or recast it in another field. Test a small separating case.
 >
-> Name specialists “[Project] — [Session]” per research/session-roster.md. Give fixed inputs and separate copies. Literature & Foundations checks assumptions and repeats the comparison by proof method. Computational Experiments seeks counterexamples while Proof Development tackles the weakest step. Use Formal Verification for stable statements with practical replay.
+> Name specialists “[Project] — [Session]” per research/session-roster.md. Give fixed inputs and separate copies. Literature & Foundations checks assumptions and repeats the comparison by proof method. Computational Experiments seeks counterexamples while Proof Development tackles the weakest step. Use Formal Verification for stable statements with practical replay. Link proof steps to declarations and checks.
 >
-> Give a fresh “[Project] — Independent Review · [card ID]” the statement, definitions and permitted sources. Follow protocols/review.md. Inspect actual context and reads. Freeze the blind challenge before disclosure. Then challenge the decisive source lemma, compare derivations and save improvements for separate review. Obtain the signed report and scorecard on the fixed subject. Verify signatures and replay at integration.
+> For significant proofs, make one bounded simplification pass during drafting or revision per protocols/research.md. Recheck changes and dependencies.
 >
-> On disagreement keep both outputs and test definitions on the smallest disputed case. Save scope, dependencies, witness, prior theorem or precise gap. Charge failures and review. Record the reviewed outcome in your lane. Check affected claims before promotion. Only the Main Research Lead integrates shared records. Record when to reopen side leads. Include evidence and a test with each transfer.
+> Give a fresh “[Project] — Independent Review · [card ID]” the statement, definitions and permitted sources. Follow protocols/review.md. Inspect actual context and reads. Freeze the blind challenge before disclosure. Then challenge the key source lemma, compare derivations and save improvements for separate review. Obtain the signed report and scorecard on the fixed subject. Verify signatures and replay at integration.
+>
+> Keep both sides of disputes and test the smallest case. Record the verdict, scope, dependencies, insight, reusable steps, failures and remaining gap. Charge failures and review. Check affected claims before promotion. Only the Main Research Lead integrates shared records. Record when to reopen side leads. Include evidence and a test with each transfer.
 >
 > Follow CONTRIBUTING.md for branches, PRs and credit by person and result. Use protocols/evaluation.md for workflow pilots. Return the tested closeout and one proposed decision to the Lab Orchestrator or human dispatcher.
 
 ### 4. Publication Planning — screen candidates
 
-> Use the explanation_level in project.json for owner updates. See GLOSSARY.md. Name this session "[Project] — Publication Planning". On the first pass inventory main, side, parked and closed work. Then screen substantive handoffs and changes since the last screened commits. Inspect proofs, experiments, negative results and independent reviews. Group related claims into coherent paper candidates.
+> Use the explanation_level in project.json for owner updates. See GLOSSARY.md. Start "[Project] — Publication Planning". Inventory main, side, parked and closed work, then screen handoffs and changes since the last screened commits. Compare proofs, experiments, negative results and reviews. Group related results by the question they illuminate.
 >
-> When a claim survives serious challenge, open templates/publication.md. Record its narrowest supported statement, significance, evidence commit, replay command and exact review or formal scope. Align the closest primary theorem's assumptions and try the derivation. Identify the first new step, contrary evidence and open priority questions.
+> For claims surviving serious challenge, use templates/publication.md. Explain the narrowest supported claim, its insight and significance. Link the commit, replay and review limits. Match primary sources’ assumptions and try the derivation. Flag contrary evidence and priority gaps. Refresh prior work before publication per protocols/discovery.md. If drafting is approved, follow protocols/research.md for any significant proof still due for simplification.
 >
-> Trace contributions from PRs and offline work to people. Invite corrections and confirm credit under CONTRIBUTING.md. For outside feedback, record the precise question, contact status and replies in the handoff or side board. Obtain authorization before outreach. Route a prior theorem or counterexample through discovery and review while other work continues.
+> Confirm individual credit for PRs and offline work per CONTRIBUTING.md. Invite corrections. Disclose human and AI roles, computation and actual checks. For optional outside feedback, log the question, contact status and replies in the handoff or side board. Obtain authorization before outreach. Route a prior theorem or counterexample through discovery and review while other work continues.
 >
-> Return a dated shortlist, overlaps and one decisive next check per candidate. Recommend review, owner consideration for drafting, parking with a reopening condition, or closure. Record the commits even on an empty pass. Track time to an expert-readable packet and later expert disposition separately. If commissioned, name a separate evaluation “[topic] · Result Assessment” or “[topic] · Manuscript Readiness”. Drafting and submission need separate approval.
+> Return a dated shortlist, overlaps and one decisive next check per candidate. Recommend review, owner consideration for drafting, parking with a reopening condition, or closure. Record commits even on empty passes. Track time to a readable packet and any later expert assessment separately. If commissioned, name a separate evaluation “[topic] · Result Assessment” or “[topic] · Manuscript Readiness”. Drafting and submission need separate approval.
 
 ### 5. Lab Orchestrator — steer the research lanes
 
-> Use the explanation_level in project.json for owner updates. See GLOSSARY.md. Start or resume "[Project] — Lab Orchestrator". Before succession check research/session-roster.md. Read protocols/sessions.md and the owner's mandate. Confirm the sole dispatcher, goal, limits and dispatch gate. In advisory mode recommend goals to the human. With standing approval dispatch through the two leads within its terms. Expansion needs human approval.
+> Use the explanation_level in project.json for owner updates. See GLOSSARY.md. Use "[Project] — Lab Orchestrator". Check research/session-roster.md before succession. Read protocols/sessions.md and the owner's mandate. Confirm the sole dispatcher, goal, limits and dispatch gate. In advisory mode recommend goals to the human. With standing approval dispatch through the two leads within its terms. Expansion needs human approval.
 >
 > Track exact threads and turns. Keep monitoring on timeout. After a wait_threads error use read_thread for each affected thread for the rest of the turn. Check the assigned turn about every 30 seconds. Back off on read failure and retain the last confirmed state. Confirm completion or an attention request before acting. Never redispatch on monitoring error.
 >
@@ -239,6 +253,6 @@ Use 1 once, 2 at founding and major refreshes, 3 per card and 4 for publication 
 >
 > Start from [primary objective]. Distinguish proof, tests, conjectures and prior work. Check corrections and transfers. Refer mature results to Publication Planning. Give parked work a reopening condition.
 >
-> Check renewal before dispatch. Once per five-card block seek an independent specialist proposal through the lead before disclosing yours. Cite all five decisions at the checkpoint. Grant the reviewed results with their assumptions and costs. What can we now do that we could not do before? Separate mathematical, strategic and objective progress. Name the remaining obstacle. Compare continuing, changing approach and parking. Record the deciding test. Follow the roster and transfer rules.
+> Check renewal before dispatch. Once per five-card block seek an independent specialist proposal through the lead before disclosing yours. Cite all five decisions at the checkpoint. Grant the reviewed results with their assumptions and costs. What can others now understand or do? Weigh mathematical, strategic and objective progress over paper, theorem or run counts. Name the remaining obstacle. Compare continuing, changing approach and parking. Record the deciding test. Follow the roster and transfer rules.
 >
 > For each justified goal name one question, fixed model and base, owner, budget including review, falsification and literature checks, required evidence and finish trigger. Keep a paste-ready /goal under 4,000 characters. Put extra detail in a tracked brief accessible to its recipient. Confirm acknowledgments and record exact turn IDs. If the mandate expires or a gate fails, record who must act next.

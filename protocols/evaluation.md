@@ -6,7 +6,7 @@ Then pilot the best change on prospective cards, freezing selection and acceptan
 
 For a claim of beyond-expert performance, specify the comparison in advance: which domain, which tasks, which researchers, what tool access, time and cost, and who judges the work. Include problem selection and novelty in prospective evaluation. Compare against the existing lab workflow first, then seek an appropriately matched expert or expert-plus-tools comparison if warranted. A fast proof of an assigned lemma and sustained independent judgment about what mathematics deserves publication are different achievements.
 
-Record the comparison in templates/workflow-trial.md. A live pilot needs an approved investigation and real evidence.
+Use the existing time and review figures to estimate any extra routine effort during a trial. Report uncertainty and whether the added explanation helped a reader check or reuse the work. Record the comparison in templates/workflow-trial.md. A live pilot needs an approved investigation and real evidence.
 
 ## Trial of the mathematical techniques
 

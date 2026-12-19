@@ -12,4 +12,8 @@ For pattern discovery, record what data suggested the conjecture and reserve uns
 
 For reusable or disputed lemmas, have a second reader translate the formal statement back to ordinary mathematics, inspect boundary cases and dependencies, then check with pinned tools and declared axioms. Cache results by statement, assumptions, toolchain and evidence version. Report replay coverage.
 
+For a formal proof, guide readers through the existing proof notes or source comments. Connect each central mathematical step to the file and named declaration that implements it. Explain how the definitions, domains and quantifiers match the intended statement. Identify assumptions, axioms, unchecked steps and any reliance on computations outside the checker. Link the tool version, replay command and actual result. A successful build establishes only what the checker accepted under those assumptions.
+
+**Illustration.** Suppose a declaration `evenPrime` says that every even prime natural number equals 2. Check that “prime” excludes 0 and 1 and that 2 itself qualifies. A restriction to numbers greater than 2 excludes the only even prime. The restricted implication then has no examples to which it applies. Record separately whether anyone checked this correspondence and whether the declaration compiled. This is a hypothetical example.
+
 Method references: [FunSearch](https://www.nature.com/articles/s41586-023-06924-6), [AI-guided mathematical intuition](https://www.nature.com/articles/s41586-021-04086-x), [QuickCheck](https://research.chalmers.se/en/publication/237427), [formal proof search](https://arxiv.org/abs/2605.22763v2), [statement alignment](https://arxiv.org/abs/2511.03108).
